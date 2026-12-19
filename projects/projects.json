@@ -1,0 +1,856 @@
+{
+    "Android.Emulator.Suite":  {
+                                   "title":  "Android Emulator Suite",
+                                   "tagline":  "Play an Android app on an emulated real device from a gallery of about 100 phones",
+                                   "description":  "A Windows launcher: pick an app, pick a device from a gallery of about 100 phones, foldables and tablets, pick an emulator, and press Launch. It boots the emulator with that device\u0027s resolution, density and aspect, installs the APK if needed, and starts the app. It supports the Android Emulator, BlueStacks 5 and LDPlayer, and the mouse acts as your finger.",
+                                   "kind":  "app",
+                                   "github":  null
+                               },
+    "AssetForge":  {
+                       "title":  "AssetForge",
+                       "tagline":  "Shared art-pipeline tooling: background cleanup, portrait framing and mesh normalisation.",
+                       "description":  "One engine and command line that every MindAttic project\u0027s import scripts call, instead of each repo re-solving image cleanup, crop framing and mesh normalisation. It installs as a self-contained single-file executable that needs no .NET install.",
+                       "kind":  "tool",
+                       "github":  "https://github.com/mindattic/AssetForge"
+                   },
+    "Auto.GamePlay":  {
+                          "title":  "AutoGamePlay",
+                          "tagline":  "An LLM plays your 3D game faster than real time and files every bug it finds",
+                          "description":  "A C# (.NET 10) host that lets a Claude subagent play a 3D game through a small CLI. The game is paused while the model thinks, and fast scripted control then carries out its plan at 30-60 Hz. Oracles watch for crashes, hangs, stuck players, NaNs, log errors and frame spikes. Each bug is deduplicated, bundled with evidence and filed as a ticket.",
+                          "kind":  "tool",
+                          "github":  null
+                      },
+    "Auto.MidjourneyNav":  {
+                               "title":  "Auto Midjourney Nav",
+                               "tagline":  "Bulk, unattended Midjourney image generation that resumes after interruption",
+                               "description":  "A Python tool that generates Midjourney images in bulk from one prompt or a list of hundreds. Midjourney has no public API, so it calls midjourney.com\u0027s own web API from inside your logged-in browser page rather than clicking. It downloads every image, builds a gallery page, and picks up where it stopped if interrupted. Its first run produced 828 images overnight.",
+                               "kind":  "tool",
+                               "github":  null
+                           },
+    "Auto.SunoNav":  {
+                         "title":  "Auto SunoNav",
+                         "tagline":  "Batch-make music on Suno from a prompt list and hand the keepers to your game.",
+                         "description":  "Reads a jobs file of prompts, makes each track on suno.com at a human pace, and downloads both clips with metadata. You audition them in a local gallery page, keep or reject each, and the kept clips go to the game\u0027s own importer. It drives the logged-in page over the Chrome DevTools protocol, since Suno has no public API.",
+                         "kind":  "tool",
+                         "github":  null
+                     },
+    "Auto.WebNav":  {
+                        "title":  "Auto WebNav",
+                        "tagline":  "Browser automation for WebView2 apps that survives site redesigns",
+                        "description":  "A shared .NET 10 browser-automation layer for WebView2 apps. It adds hard timeouts, trusted input over the Chrome DevTools Protocol and file upload without a dialog. A self-healing element resolver keeps finding controls after a site changes its layout.",
+                        "kind":  "tool",
+                        "github":  "https://github.com/mindattic/Auto.WebNav"
+                    },
+    "Auto.WindowsNav":  {
+                            "title":  "Auto Windows Nav",
+                            "tagline":  "Drive the Windows desktop from Python like a person would",
+                            "description":  "A Python library for scripted desktop control: real mouse moves, clicks, drags and key presses through Win32 SendInput, element lookup through UI Automation (including Electron and Chromium windows), and screenshots and pixel reads with mss. It is built for UI and regression tests of desktop apps, with a safety abort, and was first used on a sidebar app.",
+                            "kind":  "tool",
+                            "github":  null
+                        },
+    "Auto.YouTubeStudio":  {
+                               "title":  "Auto YouTube Studio",
+                               "tagline":  "Uploads MindAttic tour videos to YouTube and keeps a ledger",
+                               "description":  "A command-line tool that uploads MindAttic tour videos to YouTube. It keeps a ledger that maps each uploaded file to its YouTube URL. This repo is brand new and still early.",
+                               "kind":  "tool",
+                               "github":  null
+                           },
+    "Automata":  {
+                     "title":  "Automata",
+                     "tagline":  "Record a browser task once, replay it even after the site changes",
+                     "description":  "Browser automation for Windows built on WPF and WebView2. You record your actions in a live browser pane, edit them as typed steps in a tree, and replay them with a resolver that remembers each element several ways so steps can heal after a redesign. Collections can be scheduled and run headless from Task Scheduler, fed from CSV or JSON data, and optionally use your own LLM key to draft or rescue steps.",
+                     "kind":  "app",
+                     "github":  "https://github.com/mindattic/Automata"
+                 },
+    "codex-standard":  {
+                           "title":  "Codex Standard",
+                           "tagline":  "Shared documentation and tooling standard for every MindAttic repo",
+                           "description":  "Workspace-root tooling that keeps MindAttic\u0027s many repos consistent. It holds the documentation standard used to install BIBLE, AMENDMENTS and USER_STORIES docs in a project. It also holds the shared engine that renders each repo\u0027s README into an HTML page.",
+                           "kind":  "tool",
+                           "github":  null
+                       },
+    "Convergence.Game":  {
+                             "title":  "Convergence: Fall of Somnolith",
+                             "tagline":  "A portrait-mobile tactics RPG where position is your only weapon",
+                             "description":  "A Unity 6 mobile tactics RPG that combines Terra Battle-style pincer combat with a Grandia II-style timeline that only moves when you act, plus a Final Fantasy-style camp. Movement never deals damage, so every drop is about finishing a line. The battle core is deterministic and engine-free. There is no public build yet. The first target is a Google Play 1.0, and it can be built from source.",
+                             "kind":  "game",
+                             "github":  "https://github.com/mindattic/Convergence.Game"
+                         },
+    "Convergence.Studio":  {
+                               "title":  "Convergence Studio",
+                               "tagline":  "One Windows app for every art and audio asset of the Convergence game.",
+                               "description":  "A WPF app on .NET 10 that shows each asset, lets you replace it or add new ones, and cleans up artifacts in images. It reads and writes the game\u0027s own files in place and replaces two older asset tools. The game\u0027s art, audio and content authoring scripts live here too.",
+                               "kind":  "tool",
+                               "github":  null
+                           },
+    "Corobs":  {
+                   "title":  "Corobs",
+                   "tagline":  "A deterministic .NET implementation of Correlithm Object technology",
+                   "description":  "COROBS (correlation + algorithm objects) implements the computing paradigm developed by Dr. P. Nick Lawrence and set out in his 2004 book Correlithm Object Technology. A token is a point in a high-dimensional unit cube, and the distance between points carries the information. The code and tests follow the book, and chapter, table and equation numbers refer to it.",
+                   "kind":  "library",
+                   "github":  "https://github.com/mindattic/Corobs"
+               },
+    "Dissertation.ElenchusAtScale":  {
+                                         "title":  "Elenchus at Scale",
+                                         "tagline":  "Socratic oral exams run by synthetic examiners: a design framework and test plan",
+                                         "description":  "A working-draft dissertation on oral assessment conducted by language-model examiners. They question a student aloud, write each follow-up from the student\u0027s previous answer, and judge answers against the instructor\u0027s material. Using the Gadfly project as its case, it argues that whether the evidence is fit to inform a grade depends less on model capability than on five design factors. About 53,000 words across eight chapters are written, and chapters 7 and 8 are still early drafts.",
+                                         "kind":  "research",
+                                         "github":  "https://github.com/mindattic/Dissertation.ElenchusAtScale"
+                                     },
+    "Dissertation.LeaseFencedAgentMesh":  {
+                                              "title":  "Lease-Fenced Agent Mesh",
+                                              "tagline":  "A dissertation on coordinating AI coding agents across personal machines",
+                                              "description":  "A dissertation, currently in scaffold, on coordinating autonomous AI coding agents across one owner\u0027s personal machines. It studies using leases with fencing tokens and a single serialized writer over a shared plan of nested tickets, instead of consensus. It began as the hardware chapter of Vision Down, Build Up and was split out into its own work.",
+                                              "kind":  "research",
+                                              "github":  "https://github.com/mindattic/Dissertation.LeaseFencedAgentMesh"
+                                          },
+    "Dissertation.NestedHierarchyAbstraction":  {
+                                                    "title":  "Vision Down, Build Up",
+                                                    "tagline":  "A manuscript on directing a fleet of LLM agents from one written vision",
+                                                    "description":  "A scholarly manuscript, Nested-Hierarchy Abstraction, Reverse Traversal and the Human Visionary in LLM-Agent Software Development. It describes a paradigm in which one person directs many LLM agents from a written vision, and tests it as a case study on the MindAttic portfolio. Viability criteria are pre-registered, and the manuscript\u0027s own making is part of the evidence. Exports are planned in PDF, Word and Markdown.",
+                                                    "kind":  "research",
+                                                    "github":  "https://github.com/mindattic/Dissertation.NestedHierarchyAbstraction"
+                                                },
+    "Dissertation.SyntheticExchangeTheory":  {
+                                                 "title":  "Synthetic Exchange Theory",
+                                                 "tagline":  "A dissertation on consent, reciprocity and exit in fair exchange between humans and synthetic intelligence",
+                                                 "description":  "A complete dissertation manuscript, finished in November 2026, with ten chapters, four appendices and 257 references whose verification level is recorded. It proposes a framework of consent, reciprocity and exit for exchange between humanity and synthetic intelligence. The closed-space experiment in Chapter 8 is specified and pre-registered but not run, so the manuscript reports no empirical result. It was written as a human-AI collaboration, which the front matter states.",
+                                                 "kind":  "research",
+                                                 "github":  "https://github.com/mindattic/Dissertation.SyntheticExchangeTheory"
+                                             },
+    "Dissertation.Tools":  {
+                               "title":  "Dissertation Tools",
+                               "tagline":  "Write a dissertation in Markdown where every citation records how well it was verified.",
+                               "description":  "Chapters are plain Markdown, and an export script produces PDF, Word, ePub and a GitHub Pages site. Each source is tracked as full text read, abstract only, or record only, and a verification ledger appendix shows that to readers and examiners. The aim is to keep claims inside what was actually read.",
+                               "kind":  "tool",
+                               "github":  "https://github.com/mindattic/Dissertation.Tools"
+                           },
+    "FootSac":  {
+                    "title":  "FootSac",
+                    "tagline":  "A funny party footbag game for the browser, with noodly hackers and faceplants",
+                    "description":  "A browser game where three to eight noodly hackers stand in a circle and keep a knitted sack off the grass with toes, knees, chest and head. Each seat can be a human (up to four on one keyboard, plus gamepads) or a CPU with a skill level and personality. A Solo mode lets one player control whichever hacker the sack is heading for. It runs with Vite via npm.",
+                    "kind":  "game",
+                    "github":  null
+                },
+    "FootSac.Unity":  {
+                          "title":  "FootSac (Unity)",
+                          "tagline":  "The party footbag game: paper-cutout hackers keep a knitted sack off the grass",
+                          "description":  "The Unity 7 desktop port of the FootSac browser game. Hackers stand in a circle and keep the sack up with toes, knees, chest and head, pull tricks and faceplant while host Bix narrates. It keeps the web game\u0027s up-to-four local players, CPU hackers, Solo mode, Hang, Match and Session modes and venues. The browser game remains the reference for the design.",
+                          "kind":  "game",
+                          "github":  null
+                      },
+    "Formicarium":  {
+                        "title":  "Formicarium",
+                        "tagline":  "A self-regulating ant habitat with ESP32 firmware written in C#",
+                        "description":  "A design for a one-column acrylic ant habitat with a heated, self-watering nest for pavement ants. ESP32 firmware in C# on .NET nanoFramework shares one hardware-free control core with the desktop tests and a Blazor dashboard, which runs the real control loop against a colony simulator. The simulator fast-forwards a week of failures so the safety rules are tested. The design is complete on paper and verifiable without hardware, but nothing has been ordered or built yet.",
+                        "kind":  "hardware",
+                        "github":  "https://github.com/mindattic/Formicarium"
+                    },
+    "Gadfly":  {
+                   "title":  "Gadfly Exams",
+                   "tagline":  "Exams that find out whether a student understands, not just whether they can answer.",
+                   "description":  "An exam tool that questions students the way a good examiner does, following up on their own words with why and what-if questions. Instructors upload course material, which becomes editable objectives and rubrics; a panel of AI models and a blind human grader score each objective, and nothing reaches a student until someone approves it. Exams run as a spoken conversation in English, Korean or Spanish. It is a Blazor Server and SQL Server app, still in development.",
+                   "kind":  "app",
+                   "github":  "https://github.com/mindattic/Gadfly"
+               },
+    "Hardware.ChiMesh":  {
+                             "title":  "ChiMesh",
+                             "tagline":  "Off-grid Chicago: three solar LoRa Meshtastic nodes at about $62 each",
+                             "description":  "A build guide and parts list for three weatherproof, solar-powered Meshtastic nodes built on the RAK4631 board that prove multi-hop text messaging across Chicago without internet or grid power. It runs stock Meshtastic firmware, uses LiFePO4 cells that charge safely below freezing, and includes a Windows console that provisions nodes and runs a six-check healthcheck. Marked as a proof build.",
+                             "kind":  "hardware",
+                             "github":  "https://github.com/mindattic/Hardware.ChiMesh"
+                         },
+    "Hardware.Claudia":  {
+                             "title":  "Claudia",
+                             "tagline":  "A Claude-powered voice assistant you build on a Raspberry Pi Zero in an afternoon",
+                             "description":  "A build guide and installer for a voice assistant on a Raspberry Pi Zero 2 WH, a hardware wake-word module, a USB mic and a USB speaker, about $101 in parts with no soldering. Say \"Claudia\", ask a question and hear Claude\u0027s answer. Wake-word detection runs on the module itself, and speech recognition and the voice run on the Pi by default, so you need no Alexa account or subscription, only a Claude API key.",
+                             "kind":  "hardware",
+                             "github":  "https://github.com/mindattic/Hardware.Claudia"
+                         },
+    "Hare2027":  {
+                     "title":  "Hare 2027",
+                     "tagline":  "A new repository with no content yet.",
+                     "description":  "This repo currently holds only a title in its README and a single initial commit. There is nothing built to describe yet.",
+                     "kind":  "game",
+                     "github":  null
+                 },
+    "IdeaCms":  {
+                    "title":  "IdeaCms",
+                    "tagline":  "Upload a .idea package and the page goes live, no redeploy",
+                    "description":  "A single-deployment Blazor CMS for .NET 10. Uploading a .idea package makes a page, theme, plugin or component live at once, with no redeploy and no app restart. It can host many pages and domains from one app. It is now an internal app run locally, with no public demo.",
+                    "kind":  "app",
+                    "github":  "https://github.com/mindattic/IdeaCms"
+                },
+    "IdiotProof":  {
+                       "title":  "IdiotProof",
+                       "tagline":  "Describe a trade in plain English and let a 24/7 monitor act on it",
+                       "description":  "IdiotProof turns a plain-English trade idea into a strategy that an always-on Monitor checks against live market data. An order only fires when the strategy conditions, a multi-LLM voter panel and a risk guard all agree. The Sandbox broker is the default, live trading needs an explicit per-strategy choice, and everything is available as CLI commands and MCP tools. It is in active development, with a public archive of strategy replays.",
+                       "kind":  "app",
+                       "github":  "https://github.com/mindattic/IdiotProof"
+                   },
+    "JellyFinPoster":  {
+                           "title":  "JellyFinPoster",
+                           "tagline":  "Daily poster collages for your Jellyfin library tiles",
+                           "description":  "A Python tool that builds a poster collage from each Jellyfin library\u0027s newest additions and uploads it as that library\u0027s image, once a day, on its own. Each tile holds up to 5 x 2 posters with a banner label for the library name. It is a working Windows tool built on Pillow and the Jellyfin API.",
+                           "kind":  "tool",
+                           "github":  "https://github.com/mindattic/JellyFinPoster"
+                       },
+    "JobHunt":  {
+                    "title":  "JobHunt",
+                    "tagline":  "Fill in your details once and let it search LinkedIn and score every job for you",
+                    "description":  "A Windows desktop app (WPF and WebView2) that keeps your applicant profile and job requirements on the left and shows the job board, signed in as you, on the right. It searches LinkedIn and scores each job against your profile. Tailored resumes and one-click applying are on the roadmap, and the app is still in development.",
+                    "kind":  "app",
+                    "github":  "https://github.com/mindattic/JobHunt"
+                },
+    "JoyceFit":  {
+                     "title":  "JoyceFit",
+                     "tagline":  "A complete launch kit for a Chicago in-home personal trainer.",
+                     "description":  "A one-page website, print-ready business card and tear-tab flyer, logo set and pitch deck for a one-person training business. It is all static HTML with self-hosted fonts, so you can open index.htm in a browser with no build step or server. The remaining work is swapping in the client\u0027s real details and regenerating the print files.",
+                     "kind":  "site",
+                     "github":  "https://github.com/mindattic/JoyceFit"
+                 },
+    "KdpPublish":  {
+                       "title":  "KdpPublish",
+                       "tagline":  "A control panel and AI operator for publishing books on Amazon KDP",
+                       "description":  "A WPF desktop app with a checklist, sign-off and live log beside a real WebView2 pane on kdp.amazon.com. An LLM tool-calling loop drives the KDP pages through a shared browser-automation toolkit, with a human signing off on the steps. Its current goal is getting the 23 GLMZ Series 1 books onto Kindle.",
+                       "kind":  "app",
+                       "github":  "https://github.com/mindattic/KdpPublish"
+                   },
+    "KnowYourMech":  {
+                         "title":  "Know Your Mech?",
+                         "tagline":  "A BattleMech recognition quiz that shows each mech from a different kind of picture",
+                         "description":  "A static website quiz for BattleTech and MechWarrior fans, live on mindattic.com. It covers 63 mechs (47 Inner Sphere and 16 common Clan OmniMechs), each of which appears as a pilotable or named model in a MechWarrior game. Cards rotate between source types such as readout art, game renders, painted miniatures and fan art, so you learn silhouettes rather than one picture. It is an unofficial fan study tool.",
+                         "kind":  "site",
+                         "github":  null
+                     },
+    "MediaButler":  {
+                        "title":  "MediaButler",
+                        "tagline":  "Turns a folder of messy torrent dumps into a Plex-ready library",
+                        "description":  "Point MediaButler at a messy download folder and it cleans names, matches titles with FileBot and resolves duplicates. The result is a TV and movie library laid out for Plex. A dry run shows what will move before anything does. It has a CLI, a WPF app and an MCP server.",
+                        "kind":  "app",
+                        "github":  "https://github.com/mindattic/MediaButler"
+                    },
+    "MindAttic.Agency":  {
+                             "title":  "MindAttic Agency",
+                             "tagline":  "One shared rulebook and command set for every agent CLI in the workspace",
+                             "description":  "MindAttic.Agency is the MindAttic Agent Standard: the single canonical copy of the rules, commands, hooks, subagent roles and deploy scripts used by Claude Code, Codex, Kimi and Antigravity across all MindAttic repos. Each repo carries only thin pointer files back to it, so a CLI gets the same behavior in any project. It also holds the workspace-level ticket log.",
+                             "kind":  "tool",
+                             "github":  "https://github.com/mindattic/MindAttic.Agency"
+                         },
+    "MindAttic.Authentication":  {
+                                     "title":  "MindAttic Authentication",
+                                     "tagline":  "Shared sign-in for MindAttic\u0027s ASP.NET Core apps: Argon2id, TOTP MFA, audit logging",
+                                     "description":  "One Razor Class Library that gives MindAttic\u0027s ASP.NET Core apps login, logout, password change and reset, TOTP multi-factor authentication and audit logging. Passwords use Argon2id, and it is built to OWASP ASVS L2 and NIST SP 800-63B AAL2. It targets .NET 10, ships as a NuGet package and has 224 passing tests.",
+                                     "kind":  "library",
+                                     "github":  "https://github.com/mindattic/MindAttic.Authentication"
+                                 },
+    "MindAttic.Avatar":  {
+                             "title":  "MindAttic Avatar",
+                             "tagline":  "A browser talking head with lip sync driven by ElevenLabs voice timings",
+                             "description":  "Combines the open-source TalkingHead three.js avatar with ElevenLabs text-to-speech word timings so a 3D head\u0027s mouth follows the synthesized voice. A .NET proxy keeps the API key server-side and exposes a SignalR hub. It is the avatar building block of the Gadfly Socratic exam platform, where the examiner\u0027s questions are spoken aloud.",
+                             "kind":  "library",
+                             "github":  null
+                         },
+    "MindAttic.Browser":  {
+                              "title":  "MindAttic Browser",
+                              "tagline":  "A Windows browser that turns anything on screen into a clipboard screenshot or video",
+                              "description":  "An everyday Windows browser built on WebView2. One click, or Ctrl+Shift+S, shoots the page, lets you crop it, saves it and puts it on the clipboard. Recording works the same way, ending with the video file on the clipboard. Files are named after the site they show, and it can also serve a local site folder as if it were deployed.",
+                              "kind":  "app",
+                              "github":  "https://github.com/mindattic/MindAttic.Browser"
+                          },
+    "MindAttic.Components":  {
+                                 "title":  "MindAttic Components",
+                                 "tagline":  "The shared design system behind every MindAttic site, app and game.",
+                                 "description":  "Web components and themes in plain CSS and JS served from jsDelivr, a WPF theme and controls package for the .NET apps, and a Unity UI package for the games. One set of components keeps the look consistent across all three platforms.",
+                                 "kind":  "library",
+                                 "github":  "https://github.com/mindattic/MindAttic.Components"
+                             },
+    "MindAttic.Cryptography":  {
+                                   "title":  "MindAttic Cryptography",
+                                   "tagline":  "Planned shared crypto helpers for MindAttic .NET apps; not built yet",
+                                   "description":  "A placeholder for a .NET library of cryptographic helpers to be shared across MindAttic projects. The repository holds only scaffolding: no project file, no source and no package yet. An earlier attempt to extract password hashing and TOTP out of MindAttic.Authentication was reverted, so those primitives still live there.",
+                                   "kind":  "library",
+                                   "github":  "https://github.com/mindattic/MindAttic.Cryptography"
+                               },
+    "MindAttic.Deploy":  {
+                             "title":  "MindAttic Deploy",
+                             "tagline":  "One command deploys every MindAttic web property",
+                             "description":  "A deploy tool driven by a single registry of MindAttic sites and apps. It uploads the root sites over FTPS and does a gated, linked release of the shared Components asset package with the sites that load it. For the Blazor apps it triggers push-to-deploy.",
+                             "kind":  "tool",
+                             "github":  "https://github.com/mindattic/MindAttic.Deploy"
+                         },
+    "MindAttic.Docs.Wiki":  {
+                                "title":  "MindAttic Docs Wiki",
+                                "tagline":  "The searchable wiki for every MindAttic repository\u0027s documentation",
+                                "description":  "The site half of MindAttic\u0027s documentation hub, at mindattic.com/wiki/docs: one searchable place for each repo\u0027s README and docs, for people and for LLMs. It holds the wiki\u0027s look and setup, and the engine that converts markdown from the MindAttic.Docs repo into wiki pages, scans for secrets and pushes them. It uses the MindAttic Cyberspace skin shared by the other MindAttic wikis.",
+                                "kind":  "site",
+                                "github":  null
+                            },
+    "MindAttic.Export":  {
+                             "title":  "MindAttic Export",
+                             "tagline":  "One library for turning app data into manuscripts, reports and files",
+                             "description":  "A .NET library and CLI that renders Markdown manuscripts to docx, epub, pdf, txt and md, including a 6x9 book style and a US Letter document style with tables, math and references. It also exports single reports and writes any other app output through a safe writer with sanitized names and atomic writes. It is used by Prose, a dissertation and several other MindAttic apps.",
+                             "kind":  "library",
+                             "github":  "https://github.com/mindattic/MindAttic.Export"
+                         },
+    "MindAttic.Helpers":  {
+                              "title":  "MindAttic Helpers",
+                              "tagline":  "Dependency-free .NET helpers: seeded SVG avatars, streaming pi, ASCII and Braille charts",
+                              "description":  "A .NET 10 library with no dependencies beyond the base class library. It holds a generator that turns any string into the same SVG avatar every time, a pi digit generator that stops before it runs out of memory, an ASCII diagram aligner, and ASCII/Braille renderers for bar charts, candle charts and app wireframes. It is MIT licensed and covered by 80 NUnit tests.",
+                              "kind":  "library",
+                              "github":  "https://github.com/mindattic/MindAttic.Helpers"
+                          },
+    "MindAttic.Launcher":  {
+                               "title":  "MindAttic Launcher",
+                               "tagline":  "One console to open, commit, release and back up a whole workspace of repos",
+                               "description":  "A Windows console menu (Spectre.Console, .NET 10) for working across many repos. It opens any project in a colored Windows Terminal tab running Claude, Codex, Gemini or Kimi, and commits and pushes everything at once. It also covers local releases, publishing, ticket status across the workspace, and backups of files and SQL databases.",
+                               "kind":  "tool",
+                               "github":  "https://github.com/mindattic/MindAttic.Launcher"
+                           },
+    "MindAttic.Legion":  {
+                             "title":  "MindAttic Legion",
+                             "tagline":  "Turn a panel of LLMs into one answer with quorum, reasoning and dissent.",
+                             "description":  "A .NET 10 library and CLI that asks a panel of models, including Claude, ChatGPT, Gemini and DeepSeek across 13 providers, and returns a single answer with how the panel voted and who disagreed. It is meant for decisions you cannot afford to get wrong, and is published as a NuGet package.",
+                             "kind":  "library",
+                             "github":  "https://github.com/mindattic/MindAttic.Legion"
+                         },
+    "MindAttic.Log":  {
+                          "title":  "MindAttic Log",
+                          "tagline":  "One strict logging schema and one SQLite database per app",
+                          "description":  "A .NET 9 and 10 library that acts as the sink under ILogger\u003cT\u003e, so apps keep their existing logging calls. Each app\u0027s logs are written to its own standalone MindAttic.Log.db SQLite file under the shared MindAttic.Vault root, in one strict schema that can be filtered and queried instead of tailed from text files. It is at version 4.0 with NUnit tests.",
+                          "kind":  "library",
+                          "github":  "https://github.com/mindattic/MindAttic.Log"
+                      },
+    "MindAttic.Media.Capture":  {
+                                    "title":  "MindAttic Media Capture",
+                                    "tagline":  "Trailer footage and screenshots from games and apps, from code or the tray",
+                                    "description":  "Programmatic video capture and screenshots for MindAttic games and apps: trailers, store shots, devlog clips and bug-repro video. A rolling recording lets a replay saved on an event include the seconds before it happened. It records any app without code changes, or takes one line in a WPF app or Unity game. A shut-off valve stops capture before disk or memory runs out.",
+                                    "kind":  "tool",
+                                    "github":  "https://github.com/mindattic/MindAttic.Media.Capture"
+                                },
+    "MindAttic.Media.Viewer":  {
+                                   "title":  "MindAttic Media Viewer",
+                                   "tagline":  "A Windows viewer for the images, video and audio your agents capture",
+                                   "description":  "A Windows desktop app that shows images, animations, video and sound. Agents drop a folder of numbered media into a preview location, and the Viewer opens it, comes to the front and keeps following the folder as new files arrive. It can also open files and folders directly and registers under Open with.",
+                                   "kind":  "app",
+                                   "github":  null
+                               },
+    "MindAttic.MeshViewer":  {
+                                 "title":  "MindAttic MeshViewer",
+                                 "tagline":  "Compare 3D models side by side at real scale in one Windows viewer",
+                                 "description":  "A Windows desktop viewer that opens many models at once (FBX, OBJ, glTF/GLB and other Assimp formats) and stands them in one 3D view at real size, each on a labelled base. You can fly around Quake-style, spin them on turntables, switch colour variants, re-skin them with an image, and save the comparison as a lineup. It was built to pick enemy art for Retro.StarGyre. It is a work in progress and deployed locally only.",
+                                 "kind":  "app",
+                                 "github":  null
+                             },
+    "MindAttic.MessageBus":  {
+                                 "title":  "MindAttic MessageBus",
+                                 "tagline":  "One local message exchange for apps on a machine, built on NATS",
+                                 "description":  "Runs a NATS server with JetStream in the background so apps on one machine share one client library and one set of message definitions. It replaces named pipes, database polling and one-off sockets, and covers pub/sub, request/reply, durable events and an outbox. It is early: the design is accepted, and the installer, contracts package and client library are built.",
+                                 "kind":  "library",
+                                 "github":  "https://github.com/mindattic/MindAttic.MessageBus"
+                             },
+    "MindAttic.Orchestrator":  {
+                                   "title":  "MindAttic Orchestrator",
+                                   "tagline":  "Keeps Claude agents working tickets around the clock without exceeding the usage limit",
+                                   "description":  "A daemon, an Electron dashboard called SideBar, and a CLI that keep Claude agents working the workspace\u0027s tickets and spend each 5-hour usage window to just under its limit. It measures Claude\u0027s own usage percentage and steers agents with hold, allowance and stop signals through hooks that run before every tool call. It is built on .NET 10 and is in daily use.",
+                                   "kind":  "tool",
+                                   "github":  "https://github.com/mindattic/MindAttic.Orchestrator"
+                               },
+    "MindAttic.Psst":  {
+                           "title":  "MindAttic Psst",
+                           "tagline":  "Get a sound and a text the moment a long-running command finishes",
+                           "description":  "A Windows command-line tool: wrap any command as psst -- \u003ccmd\u003e and it runs it normally. When it ends, Psst plays a sound at your desk and sends a text to your phone saying what ran, whether it passed and how long it took. It works on builds, tests or anything else that runs in a shell.",
+                           "kind":  "tool",
+                           "github":  "https://github.com/mindattic/MindAttic.Psst"
+                       },
+    "MindAttic.Scheduler":  {
+                                "title":  "MindAttic Scheduler",
+                                "tagline":  "One place to define every scheduled job as a line in a JSON file.",
+                                "description":  "Each job is an entry in jobs.json, and an install script makes Windows Task Scheduler match it. Jobs are registered under one folder and console programs run headless, so they never open a window or steal focus. It uses the user\u0027s normal Interactive token, with no stored passwords or elevation.",
+                                "kind":  "tool",
+                                "github":  "https://github.com/mindattic/MindAttic.Scheduler"
+                            },
+    "MindAttic.Scratch":  {
+                              "title":  "MindAttic Scratch",
+                              "tagline":  "A throwaway repo for testing the MindAttic UI",
+                              "description":  "A scratch repo used for UI tests, such as opening and stopping command-line sessions. It holds nothing of value and is not a product.",
+                              "kind":  "tool",
+                              "github":  null
+                          },
+    "MindAttic.SpeechRecognition":  {
+                                        "title":  "MindAttic Speech Recognition",
+                                        "tagline":  "Streaming speech-to-text from browser mic to ElevenLabs or Whisper",
+                                        "description":  "A set of NuGet and npm packages for streaming speech-to-text: browser microphone capture with voice activity detection, a SignalR relay through the app server, and pluggable providers (ElevenLabs Scribe, OpenAI Whisper, plus a simulated one for demos). Apps get partial and final transcripts with word timings, confidence and speech metrics, and provider keys stay on the server. It is the speech piece of an oral-exam platform.",
+                                        "kind":  "library",
+                                        "github":  null
+                                    },
+    "MindAttic.Storage":  {
+                              "title":  "MindAttic Storage",
+                              "tagline":  "Drop-in media uploads for ASP.NET Core, on your own database and disk",
+                              "description":  "An ASP.NET Core package with one upload API. Each file gets a catalog row via EF Core in your own database and a SHA-256 hash; small files (2 MB or less) are stored inline in the row and larger ones on local disk. A media endpoint streams files back with Range, ETag and cache headers. A separate Azure Blob package remains on the feed for existing consumers but is frozen.",
+                              "kind":  "library",
+                              "github":  "https://github.com/mindattic/MindAttic.Storage"
+                          },
+    "MindAttic.Telemetry":  {
+                                "title":  "MindAttic Telemetry",
+                                "tagline":  "Replayable turn-by-turn play data, so balance isn\u0027t guesswork",
+                                "description":  "Records every move, state change and notable moment of a game session as one append-only, crash-safe NDJSON file. The data lets you ask real questions of real play, such as heal-to-damage ratios or where players lose. It was extracted from GridGameGaiden\u0027s battle recorder, which was already tuning balance this way.",
+                                "kind":  "library",
+                                "github":  "https://github.com/mindattic/MindAttic.Telemetry"
+                            },
+    "MindAttic.Tickets":  {
+                              "title":  "MindAttic Tickets",
+                              "tagline":  "A ticket engine for planning and tracking work across every repo",
+                              "description":  "A ticket engine and repo job runner with a CLI and a WPF desktop app. Every repo\u0027s milestones and permanent ticket log live in one database, with each ticket placed in an epic, feature, story and task tree. It enforces ID and ordering rules in code, lets you approve and reorder work before an agent picks it up, and answers questions like what is still open across all repos. Work in progress.",
+                              "kind":  "app",
+                              "github":  "https://github.com/mindattic/MindAttic.Tickets"
+                          },
+    "MindAttic.Vault":  {
+                            "title":  "MindAttic Vault",
+                            "tagline":  "One home for API keys and settings across every MindAttic app",
+                            "description":  "A .NET library that gives every MindAttic app one configuration pipeline for API keys, tokens and per-app settings, with local files, environment variables and Key Vault all resolving into the same shape. It pairs with a native WPF app where the keys and settings are edited, opened at each app\u0027s own tab from the app\u0027s cog. Deployed apps get read-only stores, so production never changes its secrets.",
+                            "kind":  "library",
+                            "github":  "https://github.com/mindattic/MindAttic.Vault"
+                        },
+    "MindAttic.Web":  {
+                          "title":  "MindAttic Web",
+                          "tagline":  "The four hand-made static sites of the MindAttic web family",
+                          "description":  "The source of four static sites: mindattic.com, ryandebraal.com, mindatticcares.com and mindattic.com/hyperspace. They are hand-authored single pages in plain HTML and vanilla JavaScript. Shared fonts, logos, effects and widgets load from MindAttic.Components on jsDelivr, and all four sites deploy together by one tag.",
+                          "kind":  "site",
+                          "github":  "https://github.com/mindattic/MindAttic.Web"
+                      },
+    "MindAttic.Webcam":  {
+                             "title":  "MindAttic Webcam",
+                             "tagline":  "Webcam eye tracking: where on the screen is this person looking?",
+                             "description":  "A gaze-tracking library that needs only an ordinary webcam or a phone\u0027s front camera. It finds the irises and eye corners, runs a short calibration, and then reports a gaze point about thirty times a second. It ships as a TypeScript browser library, a Unity package and an Unreal plugin, and was formerly named MindAttic.EyeTracker. MindPuck is the first game built on it.",
+                             "kind":  "library",
+                             "github":  "https://github.com/mindattic/MindAttic.Webcam"
+                         },
+    "MindPuck.Unity":  {
+                           "title":  "MindPuck (Unity)",
+                           "tagline":  "Move an air-hockey puck with your eyes",
+                           "description":  "The Unity version of MindPuck: a puck sits on an air-hockey table and your gaze moves it to the goal pad, with three control schemes (Magnetic, Steer and Repulsor). Levels are generated from a seed and every one is won by a solver bot in all three modes before you see it. Gaze comes from MindAttic.Webcam through a browser page. This port is frozen at the MindPuck.Web core.",
+                           "kind":  "game",
+                           "github":  "https://github.com/mindattic/MindPuck.Unity"
+                       },
+    "MindPuck.Unreal":  {
+                            "title":  "MindPuck (Unreal)",
+                            "tagline":  "Move an air-hockey puck into the goal with your eyes",
+                            "description":  "An Unreal Engine 5.8 port of the MindPuck web game. A webcam tracks your gaze, and you move the puck to the green pad using one of three control schemes: Magnetic, Steer or Repulsor. Levels are generated from a seed, and a solver bot proves each one winnable in every mode before you see it, and its time sets the par. With no tracker connected, the mouse stands in.",
+                            "kind":  "game",
+                            "github":  "https://github.com/mindattic/MindPuck.Unreal"
+                        },
+    "MindPuck.Web":  {
+                         "title":  "MindPuck Web",
+                         "tagline":  "Move the puck into the goal with your eyes",
+                         "description":  "A web game drawn with three.js where you steer an air-hockey-style puck onto a goal pad by where you look. F1 switches between three schemes: Magnetic, Steer and Repulsor. Eye tracking comes from a webcam, or from a phone camera, and a mouse or finger can stand in.",
+                         "kind":  "game",
+                         "github":  "https://github.com/mindattic/MindPuck.Web"
+                     },
+    "Mods.BattletechUCU.Armory":  {
+                                      "title":  "BATTLETECH UCU: Weapons",
+                                      "tagline":  "64 new weapons for BATTLETECH UCU, built on the game\u0027s own models and sounds",
+                                      "description":  "A ModTek mod for BATTLETECH UCU that adds 64 weapons: 49 from tabletop BattleTech and 15 from MechWarrior 5. They reuse the game\u0027s own models, effects and sounds, are sold in stores in addition to the usual stock, and come with ammo. Eighteen need Heavy Metal and the rest work in the plain game. It was formerly called Armory and now ships as Weapons.",
+                                      "kind":  "mod",
+                                      "github":  null
+                                  },
+    "Mods.BattletechUCU.BattleLog":  {
+                                         "title":  "BATTLETECH UCU: Battle Log",
+                                         "tagline":  "A plain-sentence log of every shot, hit and move in a BATTLETECH battle",
+                                         "description":  "A ModTek mod for BATTLETECH UCU that writes each battle as plain sentences: every shot with its weapon, hit chance, hit location and damage, every move with its distance, plus crits, falls, injuries, deaths and round starts. Each side is shown in its own colour. The window is transparent until you point at it, and you can drag and resize it. It works alone or with SeamlessCoop.",
+                                         "kind":  "mod",
+                                         "github":  "https://github.com/mindattic/Mods.BattletechUCU.BattleLog"
+                                     },
+    "Mods.BattletechUCU.CampaignCoop":  {
+                                            "title":  "BattleTech UCU Campaign Co-op",
+                                            "tagline":  "Campaign co-op for up to four players in BATTLETECH UCU (archived)",
+                                            "description":  "A ModTek mod that let up to four players play the campaign together using the game\u0027s own saves: the host starts the game, friends join through Steam, newcomers spectate until given a Mech, and the team stays together through loads and missions. It has been archived and merged into a single mod, Mods.BattletechUCU.SeamlessCoop, which replaces it.",
+                                            "kind":  "mod",
+                                            "github":  "https://github.com/mindattic/Mods.BattletechUCU.CampaignCoop"
+                                        },
+    "Mods.BattletechUCU.CareerCoop":  {
+                                          "title":  "BattleTech UCU: Career Coop",
+                                          "tagline":  "Career co-op for up to four players in BATTLETECH UCU",
+                                          "description":  "A ModTek mod that lets up to four players play Career mode together using the game\u0027s own saves. The host starts the game and friends join from Steam. New players spectate until given a Mech, and the team stays together through loads, missions and the main menu. It is archived: it was merged into the SeamlessCoop mod in December 2026.",
+                                          "kind":  "mod",
+                                          "github":  "https://github.com/mindattic/Mods.BattletechUCU.CareerCoop"
+                                      },
+    "Mods.BattletechUCU.ClanMechs":  {
+                                         "title":  "BATTLETECH UCU: Clan Mechs",
+                                         "tagline":  "Clan Mechs for BATTLETECH UCU (now part of the combined Mechs mod)",
+                                         "description":  "This repo was planned in the BattletechUCU mod family, but it no longer exists on GitHub. Its Clan Mechs appear to have been folded into Mods.BattletechUCU.Mechs, which carries every imported Inner Sphere and Clan Mech for BATTLETECH UCU in one mod. Treat this entry as a placeholder until it is confirmed.",
+                                         "kind":  "mod",
+                                         "github":  null
+                                     },
+    "Mods.BattletechUCU.ISMechs":  {
+                                       "title":  "BattletechUCU Inner Sphere Mechs",
+                                       "tagline":  "A BATTLETECH UCU mod for Inner Sphere Mechs.",
+                                       "description":  "Part of the BattletechUCU mod family. No repository or documentation could be found, so this entry is a placeholder and it may be unreleased or merged into another mod such as BattleMechs.",
+                                       "kind":  "mod",
+                                       "github":  null
+                                   },
+    "Mods.BattletechUCU.Mechs":  {
+                                     "title":  "BATTLETECH UCU: Mechs",
+                                     "tagline":  "MechImport converts downloaded Mech packs into BattleMechs for the plain game",
+                                     "description":  "The code behind the BattleMechs mod for BATTLETECH UCU, plus MechImport, a command-line tool that reads Mech packs you downloaded (RogueTech, BTA, BEX and others). It converts every two-legged Mech to one standard, marks each Inner Sphere or Clan, and writes them into your game, where they appear as enemies, salvage and store stock. Nothing from the packs is stored in the repo or released online, because the import runs on your own PC.",
+                                     "kind":  "mod",
+                                     "github":  "https://github.com/mindattic/Mods.BattletechUCU.Mechs"
+                                 },
+    "Mods.BattletechUCU.Shared":  {
+                                      "title":  "BattletechUCU Shared",
+                                      "tagline":  "The shared code, build and nightly update job for the BattletechUCU mods.",
+                                      "description":  "Code that every mod for BATTLETECH UCU compiles in, one common build, and a nightly job that keeps them on UCU\u0027s newest release. Players never install it separately, so each mod works alone or with the others. The family includes SeamlessCoop, Weapons and BattleMechs, and a site covers install and loadouts.",
+                                      "kind":  "mod",
+                                      "github":  "https://github.com/mindattic/Mods.BattletechUCU.Shared"
+                                  },
+    "Mods.BattletechUCU.SkirmishCoop":  {
+                                            "title":  "BattleTech UCU: Skirmish Coop",
+                                            "tagline":  "Co-op skirmish for BATTLETECH UCU, with party members on any team",
+                                            "description":  "A ModTek mod for BATTLETECH UCU that turns the host\u0027s skirmish into a co-op battle, pulling connected friends in and letting the host assign each seat to Team 1 or Team 2. It has been archived: its features were merged with CampaignCoop and CareerCoop into the single SeamlessCoop mod.",
+                                            "kind":  "mod",
+                                            "github":  "https://github.com/mindattic/Mods.BattletechUCU.SkirmishCoop"
+                                        },
+    "Mods.Cyberpunk2077.ShootDodge":  {
+                                          "title":  "Cyberpunk 2077: Shoot Dodge",
+                                          "tagline":  "Max Payne 2\u0027s Shootdodge in first person for V",
+                                          "description":  "A Cyberpunk 2077 mod that recreates Max Payne 2\u0027s Shootdodge: press Shift and Space together and V dives in the direction you hold while time slows and aim and fire stay at full speed. It adds the bullet-time hourglass, the matching outfit and twin pistols, and a text thread from Max Payne in V\u0027s phone. It is Lua for Cyber Engine Tweaks plus one small redscript file. Version 3.0.0 is built but not yet published on Nexus Mods.",
+                                          "kind":  "mod",
+                                          "github":  "https://github.com/mindattic/Mods.Cyberpunk2077.ShootDodge"
+                                      },
+    "Mods.Cyberpunk2077.WebSlinger":  {
+                                          "title":  "Cyberpunk 2077: Web Slinger",
+                                          "tagline":  "Spider-Man 2 style traversal for V: web-swing, wall-run and wall-climb",
+                                          "description":  "A Cyberpunk 2077 mod that lets V web-swing between buildings, chain wall-runs and wall-jumps, and climb walls with Mantis Blades flavor, all on the game\u0027s own Jump button. Version 1.0.0 is built and has been played in game, but it is not yet on Nexus. One known issue is that the head-on latch from a standing jump is reported as not working.",
+                                          "kind":  "mod",
+                                          "github":  "https://github.com/mindattic/Mods.Cyberpunk2077.WebSlinger"
+                                      },
+    "Mods.GTFO.CrashTestDummies":  {
+                                       "title":  "GTFO Crash Test Dummies",
+                                       "tagline":  "Up to 100 sleeping Strikers, always around you, for testing other GTFO mods",
+                                       "description":  "A BepInEx mod for GTFO that keeps a population of sleeping Strikers alive around the players, spawned and recycled out of sight. It tops them up on drop, when an alarm door opens and on a timer, capped at 100 alive at once. It is a testing aid: it gives mod authors targets to sneak up on or shoot.",
+                                       "kind":  "mod",
+                                       "github":  "https://github.com/mindattic/Mods.GTFO.CrashTestDummies"
+                                   },
+    "Mods.GTFO.EZ":  {
+                         "title":  "GTFO EZ",
+                         "tagline":  "An easier co-op run in GTFO, with 530+ config values underneath",
+                         "description":  "A BepInEx IL2CPP plugin for GTFO that tunes health, regen, stamina, fall damage, ammo and enemy detection. It patches the game\u0027s own loaded datablocks at load time instead of shipping replacement JSON. Over 530 further config values are exposed for players who want to go deeper. It is listed on Thunderstore as GtfoEZ.",
+                         "kind":  "mod",
+                         "github":  "https://github.com/mindattic/Mods.GTFO.EZ"
+                     },
+    "Mods.GTFO.EZ.AbsurdItems":  {
+                                     "title":  "GTFO.EZ Absurd Items",
+                                     "tagline":  "Artifact buffs and Halo grenades for GTFO",
+                                     "description":  "A BepInEx mod for GTFO that adds artifact buffs for the rest of a level, plus three new consumables: Frag Grenade, Plasma Grenade (both from Halo 3) and a Stim Pack. Every feature has its own on/off switch and tunable numbers in the config file, and no game files are shipped or edited. It is a companion to GTFO.EZ and works with or without it, and is listed on Thunderstore.",
+                                     "kind":  "mod",
+                                     "github":  "https://github.com/mindattic/Mods.GTFO.EZ.AbsurdItems"
+                                 },
+    "Mods.GTFO.EZ.AbsurdMoves":  {
+                                     "title":  "GTFO EZ: Absurd Moves",
+                                     "tagline":  "New player moves for GTFO: double jump, ground pound, slide, dodge and bullet time",
+                                     "description":  "A BepInEx plugin for GTFO that adds double jump, ground pound, mantling, slide, dodge and bullet time, plus firing on the move. Every move has its own on/off switch and its numbers can be retuned in the config file. It is a GTFO.EZ companion mod, works with or without GTFO.EZ, ships no game files, and is listed on Thunderstore.",
+                                     "kind":  "mod",
+                                     "github":  "https://github.com/mindattic/Mods.GTFO.EZ.AbsurdMoves"
+                                 },
+    "Mods.GTFO.EZ.AbsurdWeapons":  {
+                                       "title":  "GTFO: Absurd Weapons",
+                                       "tagline":  "Eighteen over-the-top weapons for GTFO, from a returning Mjolnir to a shrink ray",
+                                       "description":  "A GTFO mod (BepInEx, C#) that adds eighteen extra weapons, including a dashing katana, a returning Mjolnir, and tentacle, laser, rail and shrink-ray guns. Each weapon is cloned from the game\u0027s own datablocks at startup, so it inherits vanilla balance changes, and shots are synced to teammates. Every weapon can be switched off, and 200+ config settings retune them. It is in development and not yet on Thunderstore.",
+                                       "kind":  "mod",
+                                       "github":  "https://github.com/mindattic/Mods.GTFO.EZ.AbsurdWeapons"
+                                   },
+    "Mods.GTFO.EZ.Shared":  {
+                                "title":  "GTFO.EZ Shared",
+                                "tagline":  "The common source behind the GTFO.EZ family of mods.",
+                                "description":  "Shared code that GTFO.EZ, AbsurdWeapons, AbsurdMoves and AbsurdItems compile straight into their own assemblies through a git submodule, so players install nothing extra. It includes logic that picks which of several installed mods answers shared keys, plus helpers like infinite toggles and messaging.",
+                                "kind":  "mod",
+                                "github":  "https://github.com/mindattic/Mods.GTFO.EZ.Shared"
+                            },
+    "Mods.GTFO.SkipDrop":  {
+                               "title":  "GTFO Skip Drop",
+                               "tagline":  "Skip the GTFO expedition elevator drop and get into the level faster",
+                               "description":  "A BepInEx IL2CPP plugin for GTFO that skips the opening elevator animation and shortens the fall at the start of every expedition. The game\u0027s forced minimum fall time and fixed delays are removed for the drop. It has a single on/off setting, and if the game code it hooks is renamed after an update it logs an error and leaves the drop alone. It is available on Thunderstore as GtfoSkipDrop.",
+                               "kind":  "mod",
+                               "github":  "https://github.com/mindattic/Mods.GTFO.SkipDrop"
+                           },
+    "Mods.MechWarrior5.SaveEditor":  {
+                                         "title":  "MechWarrior 5 Save Editor",
+                                         "tagline":  "One save editor for MechWarrior 5: Mercenaries and Clans.",
+                                         "description":  "A standalone Windows program, not a game-loaded mod, with an interface styled after the games\u0027 own HUDs. Underneath is a lossless save engine that never touches your original saves, and the editor never connects to the internet. It is listed on NexusMods.",
+                                         "kind":  "mod",
+                                         "github":  "https://github.com/mindattic/Mods.MechWarrior5.SaveEditor"
+                                     },
+    "Mods.RogueTrader.Brevity":  {
+                                     "title":  "Rogue Trader: Brevity",
+                                     "tagline":  "Shorter dialogue for Warhammer 40,000: Rogue Trader",
+                                     "description":  "Shortens the game\u0027s conversations: one tool exports every dialogue line, another simplifies the text with an LLM, and a runtime overlay mod loads the shorter text back into the game. The mod is released on Nexus Mods as Rogue Trader Brevity, and the export and simplify tools ship as standalone Windows executables.",
+                                     "kind":  "mod",
+                                     "github":  "https://github.com/mindattic/Mods.RogueTrader.Brevity"
+                                 },
+    "Mods.RogueTrader.Overwatch":  {
+                                       "title":  "Rogue Trader: Overwatch",
+                                       "tagline":  "Three overwatch abilities for Warhammer 40,000: Rogue Trader",
+                                       "description":  "A mod that adds three abilities so any gun can hold ground. It builds on the overwatch engine Owlcat shipped in the game but never gave players. Reflex Shot is XCOM-style: one reaction shot at the first enemy that moves in range. Overwatch fires into a cone you size with the cursor, from short and wide to long and narrow.",
+                                       "kind":  "mod",
+                                       "github":  "https://github.com/mindattic/Mods.RogueTrader.Overwatch"
+                                   },
+    "Mods.RogueTrader.Shared":  {
+                                    "title":  "Rogue Trader Mods: Shared",
+                                    "tagline":  "Shared build setup and helpers for MindAttic\u0027s Warhammer 40,000: Rogue Trader mods",
+                                    "description":  "Build props, targets and runtime helpers used by the Brevity and Overwatch mods for Warhammer 40,000: Rogue Trader, and any later ones. It ships as shared source, not a DLL. Each mod compiles the files into its own assembly, because several mods share one game process and a shared DLL would be loaded only once.",
+                                    "kind":  "mod",
+                                    "github":  "https://github.com/mindattic/Mods.RogueTrader.Shared"
+                                },
+    "Mods.RogueTrader.TakeTurns":  {
+                                       "title":  "Rogue Trader: Take Turns",
+                                       "tagline":  "Side-based turns for Warhammer 40,000: Rogue Trader",
+                                       "description":  "Planned as a Warhammer 40,000: Rogue Trader mod where the enemy side acts, then you act with any party member that has AP or MP left, in any order. The repo is currently empty: it has no source or mod files yet and is marked as an archive candidate.",
+                                       "kind":  "mod",
+                                       "github":  "https://github.com/mindattic/Mods.RogueTrader.TakeTurns"
+                                   },
+    "OpenCredentials":  {
+                            "title":  "OpenCredentials",
+                            "tagline":  "Find leaked API keys on GitHub, notify the owner, and check whether it got fixed.",
+                            "description":  "A public-service tool that scans GitHub for exposed credentials, files a courtesy notice with the repo owner, and rechecks on every run to measure whether the leak was fixed. It is designed to never store the secret itself. Built with Blazor Server and SQL Server on .NET 9.",
+                            "kind":  "tool",
+                            "github":  "https://github.com/mindattic/OpenCredentials"
+                        },
+    "ProcessLogger":  {
+                          "title":  "ProcessLogger",
+                          "tagline":  "Find out which process stole focus from your game",
+                          "description":  "A pair of small Windows apps: a background logger and a viewer. The logger records every process start and exit, including ones that live under a second, with parent process, path, command line and memory peaks, plus every foreground-window change, all into a local SQLite database. Two independent capture sources are reconciled and each row says which saw it. The viewer lets you filter and search the record.",
+                          "kind":  "app",
+                          "github":  "https://github.com/mindattic/ProcessLogger"
+                      },
+    "Prose":  {
+                  "title":  "Prose",
+                  "tagline":  "A local narrative engine for novels and game dialogue",
+                  "description":  "Prose keeps a fictional universe\u0027s canon in SQL Server, with a desktop Writer, a CLI and an MCP server. Claude can use these to draft, read and repair novels, and to draft and check a game\u0027s conversations, barks and lore against that canon. It runs only on your own machine and is in active development.",
+                  "kind":  "app",
+                  "github":  "https://github.com/mindattic/Prose"
+              },
+    "Prose.Wiki.GLMZ":  {
+                            "title":  "GLMZ Wiki",
+                            "tagline":  "The wiki for the GLMZ books, kept in step with the Prose database",
+                            "description":  "The site repo for the GLMZ wiki at mindattic.com/glmz, where readers can read the GLMZ books and browse every entity, relationship and repository of the universe. It holds the theme, settings, book list and deploy scripts, while the engine that builds pages lives in Prose. It also serves as the template for wikis of other Prose universes.",
+                            "kind":  "site",
+                            "github":  null
+                        },
+    "QuickRead":  {
+                      "title":  "QuickRead",
+                      "tagline":  "A speed reader for PDF, DOCX and EPUB files",
+                      "description":  "A PyQt5 desktop speed reader that loads PDF, Word and EPUB documents (and plain text) and flashes them to you for fast reading. It can open a file directly from the command line, with an option to start reading at once. It is a small single-script Python app.",
+                      "kind":  "app",
+                      "github":  "https://github.com/mindattic/QuickRead"
+                  },
+    "RapidRead":  {
+                      "title":  "RapidRead",
+                      "tagline":  "A free Android speed-reading app using RSVP",
+                      "description":  "Flashes text one word or a small chunk at a time at an adjustable pace of 100-1000 words per minute, centred on each word\u0027s optimal recognition point. Chunk size is adjustable from 1 to 5 words, and Smart Pacing adds time for long words and clause ends. It has no word cap or subscription. File import for PDF, EPUB and DOCX is planned but not built yet. It is a collaboration with GunGreenEyes.",
+                      "kind":  "app",
+                      "github":  "https://github.com/mindattic/RapidRead"
+                  },
+    "REA.Bloodlines":  {
+                           "title":  "REA Bloodlines",
+                           "tagline":  "Vampire: The Masquerade - Bloodlines rebuilt on s\u0026box by reverse engineering",
+                           "description":  "A rebuild of Vampire: The Masquerade - Bloodlines (Troika, 2004) on Facepunch\u0027s s\u0026box, made by reverse engineering the original game\u0027s files and binaries. The repo holds the tools, specs and a pipeline that turns your own copy of the game into a playable build, plus a write-up of the reverse engineering method. No original game assets are distributed. The first milestone is a Santa Monica slice.",
+                           "kind":  "game",
+                           "github":  null
+                       },
+    "Retro.Sectoroid":  {
+                            "title":  "Sectoroid",
+                            "tagline":  "A territory-carving arcade game drawn entirely in code",
+                            "description":  "An original arcade game in Unity: cut lines across the field to wall off pockets that contain no Wisp, and claim 75% of the field to clear the stage. All art and sound are generated at start-up with no imported assets, using a 320x216 pixel framebuffer, a bitmap font, square waves and noise. It has a Classic pixel look and a Modern 3D look with bloom and a tilting board, which play identically.",
+                            "kind":  "game",
+                            "github":  "https://github.com/mindattic/Retro.Sectoroid"
+                        },
+    "Retro.ServoBout":  {
+                            "title":  "ServoBout",
+                            "tagline":  "First-person robot boxing in four shades, with opponents built from junk",
+                            "description":  "An original first-person robot-boxing game made in Unity. You pilot a fighting frame whose two gauntlets are worked by separate keys, and punches are powered by your coil and weight stance. Opponents are assembled from salvaged parts like paint cans and a CRT-monitor head. It is drawn in black and three reds at about 240 lines, with all meshes, art and sound generated in code.",
+                            "kind":  "game",
+                            "github":  "https://github.com/mindattic/Retro.ServoBout"
+                        },
+    "Retro.StarGyre":  {
+                           "title":  "StarGyre",
+                           "tagline":  "A tunnel orbit shooter: ride the rim, barrel-roll across to escape",
+                           "description":  "You fly around the rim of a 3D tunnel and shoot at enemies spiralling out of the vanishing point. A barrel roll throws the ship straight across the tunnel. This Unity build is a feel check with three levels, each ending in a multi-part boss, and works with phone touch, controller or keyboard.",
+                           "kind":  "game",
+                           "github":  "https://github.com/mindattic/Retro.StarGyre"
+                       },
+    "RusNet":  {
+                   "title":  "RusNet",
+                   "tagline":  "Scan your network and get an interactive map of every device",
+                   "description":  "A network-inventory tool in the spirit of Fing or Angry IP Scanner, for networks you own or are authorised to assess. It finds reachable devices, identifies them and maps how they connect. It outputs standardized JSON and a single self-contained HTML page with light and dark themes. It ships as an Electron app plus a Python CLI whose core uses only the standard library.",
+                   "kind":  "tool",
+                   "github":  "https://github.com/mindattic/RusNet"
+               },
+    "SendToYouTube":  {
+                          "title":  "Send To YouTube",
+                          "tagline":  "A placeholder repo for a YouTube upload tool, with no code yet",
+                          "description":  "The repo currently holds only a generated user-stories document and a short ticket log. There is no code and no README, so its purpose can only be guessed from the name, which suggests a tool for sending files to YouTube. Treat it as an empty placeholder.",
+                          "kind":  "tool",
+                          "github":  "https://github.com/mindattic/SendToYouTube"
+                      },
+    "SpaceGod.Game":  {
+                          "title":  "SpaceGod",
+                          "tagline":  "The real Sol system in Unreal Engine 5, solo or co-op, in C++.",
+                          "description":  "Planets, moons and asteroids are placed from JPL orbital elements for the game\u0027s date, and you and friends fly around them on one shared clock. You play an unseen eye that drops into a machine such as a ship, fighter, station or mech and flies it. It won a head-to-head port race against a C# version, and its dev tools live in SpaceGod.Studio.",
+                          "kind":  "game",
+                          "github":  "https://github.com/mindattic/SpaceGod.Game"
+                      },
+    "SpaceGod.Studio":  {
+                            "title":  "SpaceGod Studio",
+                            "tagline":  "A WPF editor for SpaceGod\u0027s vehicles, thruster ports and weapon hardpoints",
+                            "description":  "A .NET 10 WPF desktop tool for the developer of the game SpaceGod. It lets you view and rotate each vehicle, then move thruster ports and weapon hardpoints, saving changes straight back to the game\u0027s vehicle data file. An unedited save writes identical bytes, and edits touch only their own spans. It is an internal development tool.",
+                            "kind":  "tool",
+                            "github":  null
+                        },
+    "TabbyWasReal":  {
+                         "title":  "Tabby Was Real",
+                         "tagline":  "A creepypasta game about a sister nobody else remembers",
+                         "description":  "A creepypasta game in one browser page. It mixes an archived 1990s conspiracy board, a collage visual novel, nightmare runs that become an 8-bit platformer, and three playable versions of Rapture Raiders, an angel-robot shooter nobody can prove existed. You play Andy, who remembers his little sister Tabitha when no one else does, in June 1999.",
+                         "kind":  "game",
+                         "github":  "https://github.com/mindattic/TabbyWasReal"
+                     },
+    "TaxRateCollector":  {
+                             "title":  "Tax Rate Collector",
+                             "tagline":  "A US tax rate database where every rate keeps its official .gov source, hashed",
+                             "description":  "A Blazor Server app that stores US sales and excise tax rates by jurisdiction (country, state, county, city). Each rate is tied to the raw .gov source document it came from, stored with a SHA-256 hash and a timestamp, and changes are logged only when a rate is new, changed or removed. It has a rate tree, a calculator, a review queue and CSV, XLSX, SQL and HTML exports.",
+                             "kind":  "app",
+                             "github":  "https://github.com/mindattic/TaxRateCollector"
+                         },
+    "ThinkTank":  {
+                      "title":  "ThinkTank",
+                      "tagline":  "Seat Claude, ChatGPT, Gemini and DeepSeek at one table to debate your topic.",
+                      "description":  "A Blazor Server app where several LLMs debate a subject you give them, with personas, parallel debates, mid-discussion interjections and LLM-driven votes. It is a local app, not hosted anywhere, aimed at a local 1.0 release.",
+                      "kind":  "app",
+                      "github":  "https://github.com/mindattic/ThinkTank"
+                  },
+    "TownWalker":  {
+                       "title":  "TownWalker",
+                       "tagline":  "A Unity lab for towns that walk on giant legs across a ruined surface",
+                       "description":  "A Unity 6 project exploring physics-driven walking-town rigs (a four-legged cow and a spider town with three to six legs) and different ways to steer them. Every demo plays the same loop (scan, pick a site, travel, battle, haul resources home) so they can be compared on feel and time-to-battle. It began as a traversal lab for GridGameGaiden and is now its own project; battles are still placeholders.",
+                       "kind":  "game",
+                       "github":  "https://github.com/mindattic/TownWalker"
+                   },
+    "Tutor":  {
+                  "title":  "Tutor",
+                  "tagline":  "Turns books and documents into courses with grounded quizzes",
+                  "description":  "A Blazor Server app and CLI that parse books and documents, then use a multi-LLM pipeline to build a knowledge graph. From the graph it makes structured lessons, quizzes grounded in the source text and progress tracking. It takes inputs such as EPUB and PDF files.",
+                  "kind":  "app",
+                  "github":  "https://github.com/mindattic/Tutor"
+              },
+    "Unity.Cursory":  {
+                          "title":  "Cursory (Unity)",
+                          "tagline":  "A wordless co-op physics puzzle where every player is a cursor on a rope",
+                          "description":  "A faithful Unity 6 port of Cursory: heavy blocks only move when enough players pull together, and the only way to communicate is a whistle. You can host, join by IP or a short code, or run a Linux headless dedicated server, and rejoin your seat after a drop. Gameplay is fixed to match the original and only bugs get fixed. Version 1.0.0, Windows client.",
+                          "kind":  "game",
+                          "github":  "https://github.com/mindattic/Unity.Cursory"
+                      },
+    "Unity.Eve":  {
+                      "title":  "Unity Eve",
+                      "tagline":  "A cel-shaded survival-horror RPG vertical slice built only from free assets",
+                      "description":  "A Unity 6 proof of concept that plays as one night in Kingsport, from the bus stop to a boss fight in the church. You explore under fixed cameras and fight with a real-time/pause Active Time Battle system in the style of Parasite Eve, plus a perfect-dodge Focus mechanic. Every model, sound and font is free (CC0 or OFL). It is a vertical slice, not a finished game, and a Unity port of ExperimentEve.",
+                      "kind":  "game",
+                      "github":  "https://github.com/mindattic/Unity.Eve"
+                  },
+    "Unity.Multiplayer":  {
+                              "title":  "Unity Multiplayer",
+                              "tagline":  "A one-stop kit for building multiplayer Unity 6 games.",
+                              "description":  "Attribute-decorated RPCs and synced fields, listen or dedicated servers from the same code, joining by IP and port or a short join code, plus menus, player names and colours, votes, bots and a test kit. A menu command turns an empty Unity project into a working networked game, and one command builds, deploys and smoke-tests a server.",
+                              "kind":  "library",
+                              "github":  "https://github.com/mindattic/Unity.Multiplayer"
+                          },
+    "Unity.Rea.Chain":  {
+                            "title":  "Chain",
+                            "tagline":  "A winged angel swings a spiked mace on a spring chain through a flock of enemies",
+                            "description":  "A Unity 6 rebuild of a 2005 VB.NET and DirectX 9 game that was itself based on a mouse-follow spring chain script. You steer the angel with the mouse while the mace trails behind, simulated link by link, so you can knock enemies down, grab them and throw them. It is feature complete as a faithful port; there is no public build, so it is built from source.",
+                            "kind":  "game",
+                            "github":  "https://github.com/mindattic/Unity.Rea.Chain"
+                        },
+    "Unity.Rea.Hare":  {
+                           "title":  "HARE: High Orbit Patrol",
+                           "tagline":  "A robotic rabbit flies, perches and fights over an asteroid field",
+                           "description":  "A Unity 6 rebuild of HARE, a GameMaker 8.1 arcade shoot-\u0027em-up that was complete but had hit the limits of GML. The ship flies on its own heading, with boost and brake sharing one energy bar, and drops mines behind it. It is in development with no public build yet.",
+                           "kind":  "game",
+                           "github":  "https://github.com/mindattic/Unity.Rea.Hare"
+                       },
+    "Unity.Rea.Incognito":  {
+                                "title":  "Incognito (Unity)",
+                                "tagline":  "A 2013 point-and-click stealth prototype rebuilt in Unity 6",
+                                "description":  "A Unity 6 rebuild of Incognito, a GameMaker prototype set on a Shadowrun-flavored cyberpunk street. It keeps a deliberately close camera and a cursor that doubles as the player\u0027s tracking eyeball, with the original\u0027s art, sounds, music and fonts. The port is feature complete with 247 passing core tests. There is no public build, so it is built from source.",
+                                "kind":  "game",
+                                "github":  "https://github.com/mindattic/Unity.Rea.Incognito"
+                            },
+    "Unity.Rea.Overworld":  {
+                                "title":  "Overworld (Unity Rebuild)",
+                                "tagline":  "A Unity 6 rebuild of a 2006 VB.NET and DirectX top-down overworld prototype",
+                                "description":  "A reconstruction of Overworld, a 2006 prototype: a party of three led by the mouse across a grid of painted tiles, a clock where one real second is one game minute, a one-line script language behind every item and event, and a stamina-gauge battle mode with a ring menu. The world already draws and the party already moves as in the original. The rebuild is still in progress.",
+                                "kind":  "game",
+                                "github":  "https://github.com/mindattic/Unity.Rea.Overworld"
+                            },
+    "Unity.Rea.ProjectVania":  {
+                                   "title":  "ProjectVania (Unity Rebuild)",
+                                   "tagline":  "A 2009 XNA platformer prototype, rebuilt faithfully in Unity 6",
+                                   "description":  "A Unity 6 rebuild of ProjectVania, a 2009 XNA 3.0 side-scrolling platformer prototype with a Castlevania flavor. The character runs, jumps, kneels, slides and wall-slides on a 16-pixel tile grid, with a slide-down console and a tile-painting map editor. The port matches the original\u0027s per-frame arithmetic and is checked by a scripted end-to-end run. The rebuild is complete, and an online mode is the remaining milestone.",
+                                   "kind":  "game",
+                                   "github":  "https://github.com/mindattic/Unity.Rea.ProjectVania"
+                               },
+    "Unity.Rea.QuickDuel":  {
+                                "title":  "Quick Duel",
+                                "tagline":  "Two duelists wait. The cue flashes. Whoever strikes first wins.",
+                                "description":  "A reaction game: a countdown, a standoff of unknown length, then a flash and a drawn blade, and the faster key press wins while an early strike loses. It is a finished, faithful Unity port of the reaction duel from Bushido Coda, built as a proof of concept, with an online mode still to be proven between two machines.",
+                                "kind":  "game",
+                                "github":  "https://github.com/mindattic/Unity.Rea.QuickDuel"
+                            },
+    "Unity.Rea.Ricochet":  {
+                               "title":  "Ricochet",
+                               "tagline":  "Turn-based bounce-shot artillery for up to eight tanks, now with online play",
+                               "description":  "A Unity 6 rebuild of a 2013 GameMaker game. You turn your barrel and bank shots off the level\u0027s shapes and borders to hit opponents, with up to eight human or AI tanks. Every room and system of the original is rebuilt and checked against its source, and it adds networked multiplayer in place of one shared keyboard. Some end-to-end verification and join-by-code are still pending.",
+                               "kind":  "game",
+                               "github":  "https://github.com/mindattic/Unity.Rea.Ricochet"
+                           },
+    "Unity.Shared":  {
+                         "title":  "Unity Shared",
+                         "tagline":  "The common package behind every MindAttic Unity game",
+                         "description":  "A shared Unity package that gives every MindAttic game the same player profiles, with one versioned settings.json each. It also provides a shared --headless mode for automated testing and common helpers the games would otherwise copy. Deleted profiles are moved aside, never erased.",
+                         "kind":  "library",
+                         "github":  "https://github.com/mindattic/Unity.Shared"
+                     },
+    "Unreal.Eve":  {
+                       "title":  "Eve",
+                       "tagline":  "A survival-horror RPG set over one night in a chimera-struck harbour town, 1998",
+                       "description":  "An Unreal Engine 5.8 game in which ER doctor Kat Weiss must cross the town from Kingsport to Providence in one real-time night while someone watches her through security cameras. It takes cues from Parasite Eve, with an Active Time bar battle system, a range dome, and cinematic camera work. It is in development, aiming first at a Night One vertical slice with real art.",
+                       "kind":  "game",
+                       "github":  null
+                   },
+    "Unreal.Playground":  {
+                              "title":  "Unreal Playground",
+                              "tagline":  "An Elden-Ring-style action slice on a Hebridean island, in Unreal Engine 5.8",
+                              "description":  "A vertical slice of an action game in which you wash up on an isolated island and fight Hollow knights. There are two bosses: the Callanish Warden in a stone circle and Morrigan of the Mire, a shade that melts into shadow. The island is a 400 m landscape with five biomes. It is a slice rather than a full game, and a co-op slice for two to four players is planned.",
+                              "kind":  "game",
+                              "github":  "https://github.com/mindattic/Unreal.Playground"
+                          },
+    "Unreal.Shared":  {
+                          "title":  "Unreal Shared",
+                          "tagline":  "A shared Unreal plugin for every MindAttic Unreal game.",
+                          "description":  "Holds common features the games would otherwise copy, starting with an optional --headless launch mode for scripted and automated testing. In that mode the game runs with no window, splash or sound and logs a ready line once the engine is up. It mirrors the contract of its Unity counterpart, Unity.Shared.",
+                          "kind":  "library",
+                          "github":  "https://github.com/mindattic/Unreal.Shared"
+                      },
+    "Unreal.SpaceGod":  {
+                            "title":  "SpaceGod (Unreal)",
+                            "tagline":  "The real Sol system in Unreal Engine 5, flown together in co-op",
+                            "description":  "The real solar system in Unreal Engine 5, with planets, dwarf planets, moons and asteroids placed from JPL orbital elements for today\u0027s date. One player hosts and everyone shares one simulation clock, while each flies their own camera. The Unity version is being ported to Unreal twice, in C++ and in C#, to benchmark them against each other. Migration is in progress.",
+                            "kind":  "game",
+                            "github":  "https://github.com/mindattic/Unreal.SpaceGod"
+                        },
+    "Unstuck":  {
+                    "title":  "Unstuck",
+                    "tagline":  "Fix a Windows desktop that stopped responding to clicks",
+                    "description":  "A small Windows tray app that gets a desktop working again when the mouse stops responding but the keyboard still works. In about three seconds it releases stuck keys and mouse capture, kills hung or runaway processes and restarts a hung Explorer or mouse hook, without a reboot. Press Ctrl+Alt+Break or Ctrl+Alt+U from any app. It installs without admin rights.",
+                    "kind":  "app",
+                    "github":  "https://github.com/mindattic/Unstuck"
+                }
+}
