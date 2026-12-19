@@ -528,21 +528,21 @@ a:hover {
 /* ──────────────────────────────────────────────────────────────────────
    §  9   LINK BUTTONS
    ──────────────────────────────────────────────────────────────────────
-   The three buttons (Résumé / GitHub / MindAttic Cares).  They open in
-   new windows.
+   The four buttons (Projects / Résumé / GitHub / MindAttic Cares).  Projects
+   opens the showcase in this window; the other three open in new windows.
 
    Layout: one row of equal-width columns that fills 100% of the lockup,
    i.e. exactly the width of the wordmark.  Each 1fr track is the same
    width, and the widest label ("MindAttic Cares") sets the minimum, so no
-   label can clip.  The row never wraps — it scales instead, so all three
+   label can clip.  The row never wraps — it scales instead, so all four
    buttons are always visible.
 
    Sizing: every length inside is a multiple of --btn-u, which is a fixed
-   fraction of the wordmark's size (--wm).  At 0.15 the three buttons'
-   natural width is ~4.1 × the wordmark's font-size, comfortably under the
-   wordmark's ~5.3 ×, so the label text stays small next to the logo and
-   the spare space is shared evenly by the three equal columns.  (Anything
-   up to ~0.19 still fits without clipping.)  Padding, gaps, radius,
+   fraction of the wordmark's size (--wm).  At 0.13 the four buttons'
+   natural width is ~4.6 × the wordmark's font-size, under the wordmark's
+   ~5.3 ×, so the label text stays small next to the logo and the spare
+   space is shared evenly by the four equal columns.  (Anything up to
+   ~0.15 still fits without clipping.)  Padding, gaps, radius,
    border, glow and lift all grow and shrink with the screen.
 
    Hover/focus: solid red fill, brighter border, soft glow and a small
@@ -551,7 +551,7 @@ a:hover {
    ──────────────────────────────────────────────────────────────────── */
 
 .link-row {
-  --btn-u: calc(var(--wm) * 0.15);
+  --btn-u: calc(var(--wm) * 0.13);
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
@@ -1948,6 +1948,7 @@ window.homeBg = (function () {
     <h1 id="site-name" class="site-name">MindAttic</h1>
     <p id="site-motto">A distributed software development company specializing in interactive media.</p>
     <nav class="link-row" aria-label="Links">
+      <a class="ma-btn link-btn" href="/projects/">Projects</a>
       <a class="ma-btn link-btn" href="https://ryandebraal.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">R&eacute;sum&eacute;</a>
       <a class="ma-btn link-btn" href="https://github.com/mindattic" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">GitHub</a>
       <a class="ma-btn link-btn" href="https://mindatticcares.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">MindAttic Cares</a>
