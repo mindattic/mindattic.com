@@ -1,4 +1,4 @@
-<!-- Last Updated: 2026-10-03T20:22:58Z -->
+<!-- Last Updated: 2026-12-11T17:53:57Z -->
 <!--
   ════════════════════════════════════════════════════════════════════════════
   ║  Hey. You opened View Source.  I see you, and I appreciate it.           ║
@@ -25,9 +25,9 @@
   ║  The heavy stuff -- fonts, the logo, the parallax textures and the       ║
   ║  effects engine -- is deliberately NOT baked into this file.  It is      ║
   ║  plain static files served from a CDN (jsDelivr, straight out of the     ║
-  ║  MindAttic.UiUx repo, pinned to a release tag), so it is cached by the   ║
-  ║  browser, shared between MindAttic sites, and never delays the first     ║
-  ║  paint of the page itself.  No tracking pixels, no analytics, no         ║
+  ║  MindAttic.Components package, pinned to a release tag), so it is cached ║
+  ║  by the browser, shared between MindAttic sites, and never delays the    ║
+  ║  first paint of the page itself.  No tracking pixels, no analytics, no   ║
   ║  third-party fonts, no JavaScript frameworks.                            ║
   ║                                                                          ║
   ║  The tradeoff is that the page depends on that CDN being reachable.      ║
@@ -49,7 +49,7 @@
   ║  § 9  Link buttons ........ Equal-width, as wide as the wordmark         ║
   ║  § 10 Footer .............. Copyright line, fixed to the bottom edge     ║
   ║  § 11 Body ................ The DOM, in the order you read it            ║
-  ║  § 12 Cyberspace .......... Backdrop effects, synced from MindAttic.UiUx ║
+  ║  § 12 Cyberspace .......... Backdrop effects, spliced from Components    ║
   ║                                                                          ║
   ╠══════════════════════════════════════════════════════════════════════════╣
   ║                                                                          ║
@@ -71,7 +71,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MindAttic</title>
 <!-- Search-result snippet and link-preview card (Open Graph / Twitter). The image is served
-     from the MindAttic.UiUx CDN package like every other asset on this page. -->
+     from the MindAttic.Components CDN package like every other asset on this page. -->
 <meta name="description" content="MindAttic, the software studio of Ryan DeBraal: his résumé, his projects on GitHub, and the MindAttic Cares nonprofit.">
 <link rel="canonical" href="https://mindattic.com/">
 <meta name="theme-color" content="#0d1117">
@@ -80,13 +80,13 @@
 <meta property="og:title" content="MindAttic">
 <meta property="og:description" content="MindAttic, the software studio of Ryan DeBraal: his résumé, his projects on GitHub, and the MindAttic Cares nonprofit.">
 <meta property="og:url" content="https://mindattic.com/">
-<meta property="og:image" content="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/mindattic.com/logos/m-monogram.png">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/assets/mindattic.com/logos/m-monogram.png">
 <meta property="og:image:width" content="320">
 <meta property="og:image:height" content="320">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="MindAttic">
 <meta name="twitter:description" content="MindAttic, the software studio of Ryan DeBraal: his résumé, his projects on GitHub, and the MindAttic Cares nonprofit.">
-<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/mindattic.com/logos/m-monogram.png">
+<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/assets/mindattic.com/logos/m-monogram.png">
 
 <!-- Resource hints.  Open the CDN connection immediately (TLS handshake in
      parallel with parsing) and start the two fonts the first paint needs
@@ -95,9 +95,9 @@
      without it would not match the real request and the font would be
      downloaded twice. -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="icon" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/mindattic.com/logos/favicon.ico" sizes="48x48">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/fonts/attic/attic.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/fonts/outfit/outfit-latin.woff2">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/assets/mindattic.com/logos/favicon.ico" sizes="48x48">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/AtticFont/fonts/attic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/OutfitFont/fonts/outfit-latin.woff2">
 
 <!-- ═══════════════════════════════════════════════════════════════════════
      §  STYLESHEET
@@ -124,7 +124,7 @@
                      used everywhere else.
 
    Both are plain woff2 files served from the CDN (jsDelivr, out of the
-   MindAttic.UiUx repo under fonts/, pinned to a release tag)
+   MindAttic.Components repo beside each font component, pinned to a release tag)
    and are preloaded from <head>, so they start downloading before the CSS
    is parsed.  The @font-face rules sit in the <style> block right after
    this comment.  Outfit is split by unicode-range, so the browser only
@@ -136,6 +136,7 @@
 
 </style>
 
+<!-- BEGIN MINDATTIC.COMPONENTS:FONTS -->
 <style id="mindattic-fonts-css">
 /* Outfit — Google Fonts, variable weight axis 100-900, split by unicode-range.
    Use the quoted stack ('Outfit', system-ui, sans-serif) or var(--font-outfit);
@@ -145,7 +146,7 @@
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/fonts/outfit/outfit-latin-ext.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/OutfitFont/fonts/outfit-latin-ext.woff2') format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
@@ -153,7 +154,7 @@
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/fonts/outfit/outfit-latin.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/OutfitFont/fonts/outfit-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -163,7 +164,7 @@
   font-style: normal;
   font-weight: normal;
   font-display: block;
-  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/fonts/attic/attic.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/AtticFont/fonts/attic.woff2') format('woff2');
 }
 
 /* Ergonomic reuse: var(--font-outfit) / var(--font-attic) instead of
@@ -173,6 +174,87 @@
 html, body { font-family: 'Outfit', system-ui, sans-serif; }
 .site-name { font-family: 'Attic', serif; }
 </style>
+<!-- END MINDATTIC.COMPONENTS:FONTS -->
+
+<!-- BEGIN MINDATTIC.COMPONENTS:BUTTON -->
+<style id="mindattic-components-button-css">
+/* MindAttic.Components - Button/button.css
+   The base MindAttic button. Opt in with class="ma-btn" on an <a> or <button>; everything scales
+   off one unit, --ma-btn-u, so a site sizes it with a single variable. Theme it by setting the
+   --ma-btn-* variables, and add anything site-specific (a lift, a glow, a grid order) in the
+   site's own CSS on top of this. */
+.ma-btn {
+  --ma-btn-u: 1rem;
+  --ma-btn-fg: #fff;
+  --ma-btn-bg: #13161b;
+  --ma-btn-border: #e5484d;
+  --ma-btn-hover-bg: #e5484d;
+  --ma-btn-hover-border: #ff6b70;
+  display: inline-block;
+  padding: calc(var(--ma-btn-u) * 0.3) calc(var(--ma-btn-u) * 0.6);
+  border: max(0.0625rem, calc(var(--ma-btn-u) * 0.12)) solid var(--ma-btn-border);
+  border-radius: calc(var(--ma-btn-u) * 0.5);
+  background: var(--ma-btn-bg);
+  color: var(--ma-btn-fg);
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: var(--ma-btn-u);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  /* Smooth in/out interpolation between rest and hover states. */
+  transition: background-color 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The label stays --ma-btn-fg in every link state (a page's global a:hover would otherwise recolor it). */
+.ma-btn:link,
+.ma-btn:visited,
+.ma-btn:hover,
+.ma-btn:focus,
+.ma-btn:active { color: var(--ma-btn-fg); }
+
+.ma-btn:hover,
+.ma-btn:focus-visible {
+  background: var(--ma-btn-hover-bg);
+  border-color: var(--ma-btn-hover-border);
+}
+</style>
+<!-- END MINDATTIC.COMPONENTS:BUTTON -->
+
+<!-- BEGIN MINDATTIC.COMPONENTS:CAPTUREDEMO -->
+<script id="mindattic-components-capture-demo-js">
+/* MindAttic.Components - CaptureDemo/capture-demo.js
+   When should a page run its hands-free demo? When ?demo=1 is in the URL, or when the
+   MindAttic.Media.Capture bridge (window.mindattic.capture) says the session is being filmed.
+   The tour itself belongs to each page; this only decides when to start it:
+
+     MindAtticCaptureDemo.armed(function startMyTour() { ... });  */
+window.MindAtticCaptureDemo = (function () {
+  function forced() { return /(?:^|[?&])demo=1(?:&|$)/.test(location.search); }
+  function armed(go) {
+    if (forced()) { go(); return; }
+    var bridge = window.mindattic && window.mindattic.capture;
+    if (!bridge || typeof bridge.status !== 'function') return;
+    // `recording` is the StartRecording/StopRecording on-demand clip toggle, not whether
+    // `-capture video` is actually filming the session — that's `tapeRunning`. The capture
+    // engine also starts asynchronously (window must appear, then hardware encoder probing),
+    // so poll instead of checking once, or a slow-starting recorder means the demo never runs.
+    var tries = 0;
+    (function poll() {
+      bridge.status().then(function (s) {
+        if (s && (s.tapeRunning || s.recording)) { go(); return; }
+        if (++tries < 40) setTimeout(poll, 500);
+      }).catch(function () { if (++tries < 40) setTimeout(poll, 500); });
+    })();
+  }
+  return { forced: forced, armed: armed };
+})();
+</script>
+<!-- END MINDATTIC.COMPONENTS:CAPTUREDEMO -->
 
 <style>
 
@@ -207,8 +289,8 @@ html, body { font-family: 'Outfit', system-ui, sans-serif; }
   --text2: #9aa0b0;
   --text3: #5c6275;
   --rule: #3d6fa3;
-  --logo: url("https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/mindattic.com/logos/m-monogram.png");
-  --logo-tiny: url("https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/mindattic.com/logos/m-icon-16.png");
+  --logo: url("https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/assets/mindattic.com/logos/m-monogram.png");
+  --logo-tiny: url("https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/assets/mindattic.com/logos/m-icon-16.png");
 }
 
 /* ──────────────────────────────────────────────────────────────────────
@@ -216,7 +298,7 @@ html, body { font-family: 'Outfit', system-ui, sans-serif; }
    ──────────────────────────────────────────────────────────────────────
    No rules here: the backdrop is the parallax circuit board painted by
    the CYBERSPACE bundle further down in this file (§ 12).  Edit the
-   bundle in MindAttic.UiUx (not this file) to change it.
+   bundle in MindAttic.Components (not this file) to change it.
    ──────────────────────────────────────────────────────────────────── */
 
 /* ──────────────────────────────────────────────────────────────────────
@@ -446,21 +528,21 @@ a:hover {
 /* ──────────────────────────────────────────────────────────────────────
    §  9   LINK BUTTONS
    ──────────────────────────────────────────────────────────────────────
-   The three buttons (Résumé / GitHub / MindAttic Cares).  They open in
-   new windows.
+   The four buttons (Projects / Résumé / GitHub / MindAttic Cares).  Projects
+   opens the showcase in this window; the other three open in new windows.
 
    Layout: one row of equal-width columns that fills 100% of the lockup,
    i.e. exactly the width of the wordmark.  Each 1fr track is the same
    width, and the widest label ("MindAttic Cares") sets the minimum, so no
-   label can clip.  The row never wraps — it scales instead, so all three
+   label can clip.  The row never wraps — it scales instead, so all four
    buttons are always visible.
 
    Sizing: every length inside is a multiple of --btn-u, which is a fixed
-   fraction of the wordmark's size (--wm).  At 0.15 the three buttons'
-   natural width is ~4.1 × the wordmark's font-size, comfortably under the
-   wordmark's ~5.3 ×, so the label text stays small next to the logo and
-   the spare space is shared evenly by the three equal columns.  (Anything
-   up to ~0.19 still fits without clipping.)  Padding, gaps, radius,
+   fraction of the wordmark's size (--wm).  At 0.13 the four buttons'
+   natural width is ~4.6 × the wordmark's font-size, under the wordmark's
+   ~5.3 ×, so the label text stays small next to the logo and the spare
+   space is shared evenly by the four equal columns.  (Anything up to
+   ~0.15 still fits without clipping.)  Padding, gaps, radius,
    border, glow and lift all grow and shrink with the screen.
 
    Hover/focus: solid red fill, brighter border, soft glow and a small
@@ -469,7 +551,7 @@ a:hover {
    ──────────────────────────────────────────────────────────────────── */
 
 .link-row {
-  --btn-u: calc(var(--wm) * 0.15);
+  --btn-u: calc(var(--wm) * 0.13);
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
@@ -480,35 +562,16 @@ a:hover {
   gap: calc(var(--btn-u) * 0.6);
 }
 
+/* The base button (MindAttic.Components Button, .ma-btn) sized off the
+   wordmark and filled with this page's --bg2.  On top of the base hover,
+   these three add a soft red glow and a small lift. */
 .link-btn {
-  padding: calc(var(--btn-u) * 0.3) calc(var(--btn-u) * 0.6);
-  border: max(0.0625rem, calc(var(--btn-u) * 0.12)) solid #e5484d;
-  border-radius: calc(var(--btn-u) * 0.5);
-  background: var(--bg2);
-  color: #fff;
-  font-family: 'Outfit', system-ui, sans-serif;
-  font-size: var(--btn-u);
-  font-weight: 600;
-  text-align: center;
-  white-space: nowrap;
-  cursor: pointer;
-  /* Smooth in/out interpolation between rest and hover states. */
-  transition: background-color 0.28s cubic-bezier(0.4, 0, 0.2, 1),
-              border-color 0.28s cubic-bezier(0.4, 0, 0.2, 1),
-              box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1),
-              transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --ma-btn-u: var(--btn-u);
+  --ma-btn-bg: var(--bg2);
 }
-
-.link-btn:link,
-.link-btn:visited,
-.link-btn:hover,
-.link-btn:focus,
-.link-btn:active { color: #fff; }
 
 .link-btn:hover,
 .link-btn:focus-visible {
-  background: #e5484d;
-  border-color: #ff6b70;
   box-shadow: 0 0 calc(var(--btn-u) * 0.9) rgba(229, 72, 77, 0.55);
   transform: translateY(calc(var(--btn-u) * -0.12));
 }
@@ -540,12 +603,12 @@ a:hover {
 </head>
 <body>
 
-<!-- BEGIN MINDATTIC.UIUX:CYBERSPACE -->
-<!-- Generated by MindAttic.UiUx/sync/sync-mindattic-com.ps1. Do not edit by hand.
-     Edit MindAttic.UiUx/Components/Cyberspace/* and re-run the sync.
-     console-bg.js + sacred-geometry.js load from jsDelivr (pinned tag); bump -CyberspaceCdnTag to ship a new build. -->
+<!-- BEGIN MINDATTIC.COMPONENTS:CYBERSPACE -->
+<!-- Generated by MindAttic.Components/web/build/build-sites.mjs. Do not edit by hand.
+     Edit MindAttic.Components/web/components/Cyberspace/* and re-run the build.
+     console-bg.js and its libraries load from jsDelivr (pinned tag); the linked deploy pins each new release. -->
 <!-- ════════════════════════════════════════════════════════════════════════
-     MindAttic.UiUx - cyberspace/frontpage.html
+     MindAttic.Components - cyberspace/frontpage.html
      The DOM scaffolding the CYBERSPACE effects expect.
 
        .cyberspace-sl-fine     : fine scan-line overlay (#ff0033 1px gradient)
@@ -559,12 +622,12 @@ a:hover {
 <div class="cyberspace-sl-coarse"   aria-hidden="true"></div>
 <div class="console-bg-host" aria-hidden="true"></div>
 
-<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.00.png">
-<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.01.png">
-<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.02.png">
+<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.00.png">
+<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.01.png">
+<link rel="preload" as="image" fetchpriority="low" href="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.02.png">
 <style id="mindattic-components-cyberspace-css">
 /* ====================================================================
- * MindAttic.UiUx - cyberspace/frontpage.css
+ * MindAttic.Components - cyberspace/frontpage.css
  * Cyberpunk console-background (CYBERSPACE) effects system.
  * Lifted from Prose/wwwroot/app.css (lines 1079-1803).
  * Canonical source. DO NOT EDIT downstream copies - edit here and re-sync.
@@ -1300,11 +1363,11 @@ hr {
 }
 </style>
 <script id="mindattic-components-cyberspace-js">
-/* ---- circuitboard textures (jsDelivr URLs @V11) ---- */
+/* ---- circuitboard textures (jsDelivr URLs @V4) ---- */
 window.__cyberspaceCircuitboardSrcs = [
-  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.00.png',
-  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.01.png',
-  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/assets/circuitboard.02.png'
+  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.00.png',
+  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.01.png',
+  'https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/assets/circuitboard.02.png'
 ];
 
 /* ---- loader.js ---- */
@@ -1822,6 +1885,10 @@ window.homeBg = (function () {
 
     // ── Public entry point ───────────────────────────────────────────────────
 
+    // Bumped by every apply(), so an image still loading from an earlier call can't finish after a
+    // newer one and overwrite it (or restart the flicker and scan lines on the wrong image).
+    var applyGen = 0;
+
     function apply(imgId, imageUrl) {
         var imgEl = document.getElementById(imgId);
         if (!imgEl) return;
@@ -1829,8 +1896,10 @@ window.homeBg = (function () {
         stopScanlineAnim();
         stopLightFlicker();
 
+        var gen = ++applyGen;
         var src = new Image();
         src.onload = function () {
+            if (gen !== applyGen) return;
             var dataUrl = renderTorn(src);
             if (dataUrl) { imgEl.src = dataUrl; }
             imgEl.style.opacity = '1';
@@ -1842,7 +1911,7 @@ window.homeBg = (function () {
                 startScanlineAnim(imgEl);
             });
         };
-        src.onerror = function () { imgEl.style.opacity = '1'; };
+        src.onerror = function () { if (gen === applyGen) imgEl.style.opacity = '1'; };
         src.src = imageUrl;
     }
 
@@ -1850,9 +1919,11 @@ window.homeBg = (function () {
 })();
 
 </script>
-<script id="mindattic-components-cyberspace-sacred-geometry-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/SacredGeometry/sacred-geometry.js" defer></script>
-<script id="mindattic-components-cyberspace-console-bg-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.UiUx@V11/Components/Cyberspace/console-bg.js" defer></script>
-<!-- END MINDATTIC.UIUX:CYBERSPACE -->
+<script id="mindattic-components-cyberspace-sacred-geometry-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/SacredGeometry/sacred-geometry.js" defer></script>
+<script id="mindattic-components-cyberspace-hyperspace-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Hyperspace/hyperspace.js" defer></script>
+<script id="mindattic-components-cyberspace-hyperspace-reader-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Hyperspace/hyperspace-reader.js" defer></script>
+<script id="mindattic-components-cyberspace-console-bg-js" src="https://cdn.jsdelivr.net/gh/mindattic/MindAttic.Components@V4/web/components/Cyberspace/console-bg.js" defer></script>
+<!-- END MINDATTIC.COMPONENTS:CYBERSPACE -->
 
 <!-- ═════════════════════════════════════════════
      §  11  BODY
@@ -1864,7 +1935,7 @@ window.homeBg = (function () {
                             link buttons beneath them.
        <footer>           — Copyright, fixed to the bottom edge.
        <script>           — fits the motto to the wordmark's width.
-       <script>           — tap outside the lockup: a spark surge and a
+       <script>           — tap outside the lockup: a quiet tap hint and a
                             random Cyberspace effect, both at the tap.
 
      The three links are plain <a> elements — no script builds them, so
@@ -1883,9 +1954,10 @@ window.homeBg = (function () {
     <h1 id="site-name" class="site-name">MindAttic</h1>
     <p id="site-motto">A distributed software development company specializing in interactive media.</p>
     <nav class="link-row" aria-label="Links">
-      <a class="link-btn" href="https://ryandebraal.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">R&eacute;sum&eacute;</a>
-      <a class="link-btn" href="https://github.com/mindattic" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">GitHub</a>
-      <a class="link-btn" href="https://mindatticcares.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">MindAttic Cares</a>
+      <a class="ma-btn link-btn" href="/projects/">Projects</a>
+      <a class="ma-btn link-btn" href="https://ryandebraal.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">R&eacute;sum&eacute;</a>
+      <a class="ma-btn link-btn" href="https://github.com/mindattic" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">GitHub</a>
+      <a class="ma-btn link-btn" href="https://mindatticcares.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-window-note">MindAttic Cares</a>
     </nav>
     <span id="new-window-note" hidden>Opens in a new window.</span>
   </div>
@@ -2023,17 +2095,17 @@ window.homeBg = (function () {
 })();
 </script>
 
-<!-- Tap / click around the lockup → a spark surge and one random Cyberspace
+<!-- Tap / click around the lockup → a quiet tap hint and one random Cyberspace
      effect, both starting where you tapped.
      console-bg.js (loaded above in the CYBERSPACE block) exposes:
        consoleBg.inKeepout(x, y)        — is this point in the buffer zone
                                           (the .lockup keepout plus a small
                                           margin)?
-       consoleBg.spawnSparkBurst(x, y)  — a short shower of sparks that
-                                          cool from white to cyan to
-                                          orange-red and burn out, with a
-                                          flash ring (only a brief flash if
-                                          you prefer reduced motion).
+       consoleBg.spawnSparkBurst(x, y)  — a small soft glow and a single
+                                          thin ring that ease outward a
+                                          short distance and fade (just the
+                                          glow, stationary, if you prefer
+                                          reduced motion).
        consoleBg._demo.spawn*(origin)   — one effect each.  Underscore-
                                           prefixed means "dev handle, not a
                                           stable API", but it's the only
@@ -2041,8 +2113,9 @@ window.homeBg = (function () {
                                           on demand.
      Points are viewport percentages.  Given an origin { x, y }, every effect
      starts there: windows and popups open on it, fragments type out from
-     it, glyph clusters gather around it, and traces, pulsars, cascades and
-     predator swarms spread out from it.
+     it, glyph clusters gather around it, a Hyperspace Reader opens its
+     scanner window on it, and traces, pulsars, cascades and predator swarms
+     spread out from it.
      The engine keeps each effect on screen and out of the buffer zone.  An
      effect that has nothing to do (a trace already running, say) returns
      false, and the next one in the shuffled list is tried instead.
@@ -2069,15 +2142,11 @@ document.addEventListener('DOMContentLoaded', function () {
     function (o) { return fx.spawnMorseDot(o); },         // PULSAR    — Morse dot
     function (o) { return fx.spawnFolderRip(o); },        // HEIST     — folder rip
     function (o) { return fx.spawnCascade(o); },          // CASCADE   — window burst
-    function (o) { return fx.spawnArtifactPredator(o); }  // PREDATOR  — wasp swarm
+    function (o) { return fx.spawnArtifactPredator(o); }, // PREDATOR  — wasp swarm
+    function (o) { return fx.spawnHyperspaceReader(o); }   // READER    — Hyperspace Reader
   ];
 
-  document.addEventListener('pointerdown', function (e) {
-    if (e.button > 0) return;   // right/middle click: leave the context menu alone
-    if (e.target.closest && e.target.closest('a')) return;
-    var o = { x: e.clientX / window.innerWidth  * 100,
-              y: e.clientY / window.innerHeight * 100 };
-    if (cb.inKeepout && cb.inKeepout(o.x, o.y)) return;
+  function fireRandomEffect(o) {
     try { if (cb.spawnSparkBurst) cb.spawnSparkBurst(o.x, o.y); } catch (err) {}
     // Try the effects in a random order until one spawns.
     var order = effects.slice();
@@ -2088,7 +2157,28 @@ document.addEventListener('DOMContentLoaded', function () {
     for (var k = 0; k < order.length; k++) {
       try { if (order[k](o) !== false) break; } catch (err) {}
     }
+  }
+
+  document.addEventListener('pointerdown', function (e) {
+    if (e.button > 0) return;   // right/middle click: leave the context menu alone
+    if (e.target.closest && e.target.closest('a')) return;
+    var o = { x: e.clientX / window.innerWidth  * 100,
+              y: e.clientY / window.innerHeight * 100 };
+    if (cb.inKeepout && cb.inKeepout(o.x, o.y)) return;
+    fireRandomEffect(o);
   });
+
+  // Capture demo mode: the backdrop already runs itself; just add the occasional
+  // programmatic burst so a recording shows the same variety a real visitor's taps would.
+  (function () {
+    var armed = window.MindAtticCaptureDemo.armed;
+    function loop() {
+      var o = { x: 10 + Math.random() * 80, y: 10 + Math.random() * 80 };
+      if (!cb.inKeepout || !cb.inKeepout(o.x, o.y)) fireRandomEffect(o);
+      setTimeout(loop, 4000 + Math.random() * 5000);
+    }
+    armed(loop);
+  })();
 });
 </script>
 

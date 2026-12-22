@@ -1,12 +1,22 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
+# OS and editor state
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.user
+.vs/
 
-/.vs
+# Agent session transcripts (/quicksave)
+.claude/quicksave.md*
 
-# FTP deploy credentials — never commit
+# FTP deploy credentials: never commit. Deploys read them from MindAttic.Deploy.
 /settings.json
 
-# Generated IdiotProof replay archive (published via MindAttic.Deploy, not committed)
-idiotproof/replays/
-.claude/quicksave.md*
+# Generated IdiotProof replay archive: written by IdiotProof's Monitor, published by
+# MindAttic.Deploy's idiotproof-replays site, never committed
+/idiotproof/replays/
+
+# Generated projects showcase: written by tools/build-projects.ps1 from
+# projects/projects.json and the showcase root, never committed
+/projects/index.htm
+/projects/*/
