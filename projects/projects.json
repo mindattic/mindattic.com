@@ -664,13 +664,6 @@
                             "kind":  "game",
                             "github":  "https://github.com/mindattic/Retro.Sectoroid"
                         },
-    "Retro.ServoBout":  {
-                            "title":  "ServoBout",
-                            "tagline":  "First-person robot boxing in four shades, with opponents built from junk",
-                            "description":  "An original first-person robot-boxing game made in Unity. You pilot a fighting frame whose two gauntlets are worked by separate keys, and punches are powered by your coil and weight stance. Opponents are assembled from salvaged parts like paint cans and a CRT-monitor head. It is drawn in black and three reds at about 240 lines, with all meshes, art and sound generated in code.",
-                            "kind":  "game",
-                            "github":  "https://github.com/mindattic/Retro.ServoBout"
-                        },
     "Retro.StarGyre":  {
                            "title":  "StarGyre",
                            "tagline":  "A tunnel orbit shooter: ride the rim, barrel-roll across to escape",
@@ -685,6 +678,13 @@
                    "kind":  "tool",
                    "github":  "https://github.com/mindattic/RusNet"
                },
+    "ScrapFighter":  {
+                        "title":  "Scrap Fighter",
+                        "tagline":  "First-person robot boxing on a generation ship, in black and red",
+                        "description":  "An original first-person robot-boxing game made in Unity. You pilot a boxing machine whose two gauntlets are worked by separate keys: block or dodge a punch, read the gap it leaves and answer it. Ten purpose-built fighters stand across the ring, each with its own moves, special and quirk. There is a story, a gym, a workshop for building your own robot from the parts you win, and online bouts. Everything is black and red, with all meshes, art and sound generated in code.",
+                        "kind":  "game",
+                        "github":  "https://github.com/mindattic/ScrapFighter"
+                    },
     "SendToYouTube":  {
                           "title":  "Send To YouTube",
                           "tagline":  "A placeholder repo for a YouTube upload tool, with no code yet",
