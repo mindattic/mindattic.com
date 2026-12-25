@@ -338,7 +338,7 @@
     "MindAttic.MeshViewer":  {
                                  "title":  "MindAttic MeshViewer",
                                  "tagline":  "Compare 3D models side by side at real scale in one Windows viewer",
-                                 "description":  "A Windows desktop viewer that opens many models at once (FBX, OBJ, glTF/GLB and other Assimp formats) and stands them in one 3D view at real size, each on a labelled base. You can fly around Quake-style, spin them on turntables, switch colour variants, re-skin them with an image, and save the comparison as a lineup. It was built to pick enemy art for Retro.StarGyre. It is a work in progress and deployed locally only.",
+                                 "description":  "A Windows desktop viewer that opens many models at once (FBX, OBJ, glTF/GLB and other Assimp formats) and stands them in one 3D view at real size, each on a labelled base. You can fly around Quake-style, spin them on turntables, switch colour variants, re-skin them with an image, and save the comparison as a lineup. It was built to pick enemy art for StarGyre.Game. It is a work in progress and deployed locally only.",
                                  "kind":  "app",
                                  "github":  null
                              },
@@ -664,12 +664,12 @@
                             "kind":  "game",
                             "github":  "https://github.com/mindattic/Retro.Sectoroid"
                         },
-    "Retro.StarGyre":  {
-                           "title":  "StarGyre",
+    "StarGyre.Game":  {
+                           "title":  "Star Gyre",
                            "tagline":  "A tunnel orbit shooter: ride the rim, barrel-roll across to escape",
                            "description":  "You fly around the rim of a 3D tunnel and shoot at enemies spiralling out of the vanishing point. A barrel roll throws the ship straight across the tunnel. This Unity build is a feel check with three levels, each ending in a multi-part boss, and works with phone touch, controller or keyboard.",
                            "kind":  "game",
-                           "github":  "https://github.com/mindattic/Retro.StarGyre"
+                           "github":  "https://github.com/mindattic/StarGyre.Game"
                        },
     "RusNet":  {
                    "title":  "RusNet",
