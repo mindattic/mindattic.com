@@ -94,8 +94,7 @@ tag-pinned jsDelivr package instead of being embedded in the page.
   `MindAttic.Deploy` uploads the folder as its `idiotproof-replays` site.
 - **`docs/`** — the Codex canon (this file, `AMENDMENTS.md`, `USER_STORIES.md`, the generated
   `BIBLE.digest.md`, and `images/` used by the README).
-- **`tools/`** — `codex.ps1` (`doctor` / `digest`) and `build-readme.ps1` (renders `README.md` to
-  `README.htm`).
+- **`tools/`** — `codex.ps1` (`doctor` / `digest`).
 - **`.claude/`** — `commands/` (`/deploy`, `/quicksave`, `/quickload`), `skills/` (`run`, `commit`,
   `discard`, `revert`), `hooks/` (Codex digest injection, quickload-on-do), `settings.json`
   (PostToolUse last-updated stamp + SessionStart and UserPromptSubmit hooks), `settings.local.json`.

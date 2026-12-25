@@ -87,8 +87,7 @@ mindattic.com/
 │   └── replays/               # Generated trade-replay HTML archive: gitignored, deploy-only
 ├── docs/                      # Codex canon: BIBLE, AMENDMENTS, USER_STORIES, images/
 ├── tools/
-│   ├── codex.ps1              # doctor (validate docs/) and digest (regenerate BIBLE.digest.md)
-│   └── build-readme.ps1       # Thin wrapper -> shared engine in ../codex-standard/build-readme.ps1
+│   └── codex.ps1              # doctor (validate docs/) and digest (regenerate BIBLE.digest.md)
 ├── .claude/                   # Slash commands (/deploy, /quicksave, /quickload), skills
 │                              #   (/run, /commit, /discard, /revert), hooks (digest injection,
 │                              #   quickload-on-do)
@@ -176,7 +175,6 @@ There is no compiler or unit-test suite in this folder: it is a static HTML page
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\codex.ps1 doctor   # validate docs/
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\codex.ps1 digest   # regenerate the digest
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-readme.ps1   # regenerate README.htm
 ```
 
 ## Documentation
